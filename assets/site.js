@@ -1,23 +1,23 @@
 // Yomo marketing site — shared behaviour.
 (function () {
   // The head sets the initial class before paint; controls live here so every
-  // page shares preference, system-theme changes, and browser-tab updates.
+  // page shares the explicit preference and browser-tab updates. The design
+  // preview starts in light mode even when the system prefers dark.
   var themeKey = 'yomo-theme';
-  var systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
   function savedTheme() {
     try { return localStorage.getItem(themeKey); } catch (e) { return null; }
   }
   function showTheme(dark) {
     document.documentElement.classList.toggle('dark', dark);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', dark ? '#0c111d' : '#f8f9fb');
+    if (meta) meta.setAttribute('content', dark ? '#151a14' : '#fafaf3');
     document.querySelectorAll('[data-theme-toggle]').forEach(function (button) {
       button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
       button.setAttribute('aria-pressed', String(dark));
       button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
     });
   }
-  showTheme(savedTheme() === 'dark' || (!savedTheme() && systemTheme.matches));
+  showTheme(savedTheme() === 'dark');
   document.querySelectorAll('[data-theme-toggle]').forEach(function (button) {
     button.addEventListener('click', function () {
       var dark = !document.documentElement.classList.contains('dark');
@@ -25,11 +25,8 @@
       showTheme(dark);
     });
   });
-  systemTheme.addEventListener('change', function () {
-    if (!savedTheme()) showTheme(systemTheme.matches);
-  });
   window.addEventListener('storage', function (event) {
-    if (event.key === themeKey) showTheme(savedTheme() === 'dark' || (!savedTheme() && systemTheme.matches));
+    if (event.key === themeKey) showTheme(savedTheme() === 'dark');
   });
 
   // Mobile menu

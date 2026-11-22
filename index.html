@@ -1,101 +1,33 @@
-<!DOCTYPE html>
-<html class="scroll-smooth" lang="en">
+<!doctype html>
+<html class="scroll-smooth" lang="en-IN" data-type="software">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="theme-color" content="#f8f9fb"/>
-<script>try { if (localStorage.getItem('yomo-theme') === 'dark' || (!localStorage.getItem('yomo-theme') && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark'); } catch (e) { if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark'); }</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fafaf3">
+<script>try { if (localStorage.getItem('yomo-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) { /* storage unavailable */ }</script>
 <title>Yomo — the read-only money assistant for India</title>
-<meta name="description" content="Yomo reads the bank alerts in your Gmail, the statements you forward and, on Android, the bank SMS on your phone — then answers what you can spend, what you owe and where it went. No bank logins. Free to start."/>
-<link rel="canonical" href="https://meetyomo.in/"/>
-<meta property="og:type" content="website"/>
-<meta property="og:site_name" content="Yomo"/>
-<meta property="og:title" content="Yomo — the read-only money assistant for India"/>
-<meta property="og:description" content="Yomo reads the bank alerts in your Gmail, the statements you forward and, on Android, the bank SMS on your phone — then answers what you can spend, what you owe and where it went. No bank logins. Free to start."/>
-<meta property="og:url" content="https://meetyomo.in/"/>
-<meta property="og:image" content="https://meetyomo.in/assets/icon-180.png"/>
-<meta name="twitter:card" content="summary"/>
-<link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64"/>
-<link rel="apple-touch-icon" href="assets/icon-180.png"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="assets/site.css?v=a7bdd20609ad"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
-<script id="tailwind-config">
-tailwind.config = {
-  darkMode: "class",
-  theme: {
-    extend: {
-      colors: Object.fromEntries([
-        "surface", "surface-dim", "surface-bright", "surface-container-lowest",
-        "surface-container-low", "surface-container", "surface-container-high",
-        "surface-container-highest", "on-surface", "on-surface-variant",
-        "inverse-surface", "inverse-on-surface", "hairline", "outline",
-        "outline-variant", "primary", "primary-hover", "on-primary",
-        "primary-container", "on-primary-container", "secondary", "on-secondary",
-        "secondary-container", "on-secondary-container", "tertiary",
-        "tertiary-container", "on-tertiary-container", "error",
-        "error-container", "on-error-container", "primary-fixed",
-        "primary-fixed-dim", "on-primary-fixed", "secondary-fixed",
-        "secondary-fixed-dim", "tertiary-fixed", "tertiary-fixed-dim",
-        "magenta", "prosperity"
-      ].map(name => [name, `rgb(var(--color-${name}) / <alpha-value>)`])),
-      borderRadius: {
-        sm: "0.25rem",
-        DEFAULT: "0.5rem",
-        md: "0.75rem",
-        lg: "1rem",
-        xl: "1.5rem",
-        full: "9999px"
-      },
-      spacing: {
-        gutter: "1rem",
-        "gutter-mobile": "0.75rem",
-        margin: "1.25rem",
-        "margin-mobile": "1rem",
-        "space-xs": "0.25rem",
-        "space-sm": "0.5rem",
-        "space-md": "1rem",
-        "space-lg": "1.5rem",
-        "space-xl": "2rem"
-      },
-      fontFamily: {
-        display: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
-        headline: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
-        body: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
-        label: ["Plus Jakarta Sans", "system-ui", "sans-serif"]
-      },
-      fontSize: {
-        "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.03em", fontWeight: "700" }],
-        "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "600" }],
-        "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.015em", fontWeight: "600" }],
-        "headline-sm": ["18px", { lineHeight: "26px", letterSpacing: "-0.01em", fontWeight: "600" }],
-        "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "-0.005em", fontWeight: "400" }],
-        "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }],
-        "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400" }],
-        "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "600" }],
-        "label-md": ["13px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "500" }],
-        "label-sm": ["11px", { lineHeight: "16px", letterSpacing: "0.04em", fontWeight: "600" }],
-        "currency-hero": ["34px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }],
-        "currency-card": ["20px", { lineHeight: "26px", letterSpacing: "-0.01em", fontWeight: "600" }]
-      },
-      boxShadow: {
-        soft: "0 4px 20px rgba(5,7,34,0.04)",
-        lift: "0 20px 36px -12px rgba(16,18,34,0.08), 0 1px 3px rgba(0,0,0,0.03)"
-      }
-    }
-  }
-};
-</script>
+<meta name="description" content="Yomo reads the bank alerts in your Gmail, the statements you forward and, on Android, the bank SMS on your phone — then answers what you can spend, what you owe and where it went. No bank logins. Free to start.">
+<link rel="canonical" href="https://meetyomo.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yomo">
+<meta property="og:title" content="Yomo — the read-only money assistant for India">
+<meta property="og:description" content="Yomo reads the bank alerts in your Gmail, the statements you forward and, on Android, the bank SMS on your phone — then answers what you can spend, what you owe and where it went. No bank logins. Free to start.">
+<meta property="og:url" content="https://meetyomo.in/">
+<meta property="og:image" content="https://meetyomo.in/assets/icon-180.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/mascot.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/mascot.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <noscript><style>.rise{opacity:1;transform:none}</style></noscript>
-</head>
-<body class="bg-surface font-body text-body-md text-on-surface antialiased">
-<header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl border-b border-hairline">
-  <div class="h-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between gap-2 lg:gap-6">
-    <a class="flex items-center gap-2 lg:gap-3 group shrink-0" href="index.html" aria-label="Yomo home">
+<link rel="stylesheet" href="assets/preview-tailwind.css?v=8277ef63446a"><link rel="stylesheet" href="assets/site.css?v=a7bdd20609ad"><link rel="stylesheet" href="assets/preview-design.css?v=8b49b07c465e"></head>
+<body class="bg-surface font-body text-body-md text-on-surface antialiased" id="top">
+<a class="ix-skip" href="#content">Skip to content</a><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl border-b border-hairline">
+  <div class="h-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between gap-2 lg:gap-6 ix-rail">
+    <a class="flex items-center gap-2 lg:gap-3 group shrink-0" href="#top" aria-label="Yomo home">
       <span class="w-9 h-9 rounded-xl overflow-hidden bg-surface-container-low border border-hairline shadow-[0_2px_8px_rgba(5,7,34,0.06)] flex items-center justify-center shrink-0">
-        <img src="assets/mascot.png" alt="Yomo mascot" class="w-full h-full object-cover"/>
+        <img src="assets/mascot.png" alt="Yomo mascot" class="w-full h-full object-cover">
       </span>
       <span class="flex flex-col">
         <span class="font-headline text-headline-sm text-primary tracking-tight font-bold leading-none">Yomo</span>
@@ -103,124 +35,108 @@ tailwind.config = {
       </span>
     </a>
     <nav class="hidden lg:flex items-center gap-8">
-        <a class="font-body-md text-body-md text-primary font-semibold relative after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-0.5 after:bg-primary after:rounded-full" href="index.html">Home</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#how-it-works">How it works</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#features">Features</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="pricing.html">Pricing</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="security.html">Security</a>
+        <a class="font-body-md text-body-md text-primary font-semibold relative after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-0.5 after:bg-primary after:rounded-full" href="#top">Home</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#how-it-works">How it works</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#features">Features</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#pricing">Pricing</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#privacy">Security</a>
         <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="about.html">About</a>
     </nav>
     <div class="flex items-center gap-1 min-[360px]:gap-2 lg:gap-3 shrink-0">
       <button data-theme-toggle type="button" class="w-10 h-10 shrink-0 grid place-items-center rounded-full text-primary hover:bg-surface-container transition-colors" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
         <span class="w-8 h-8 rounded-full bg-surface-container grid place-items-center" aria-hidden="true">
-          <svg data-icon-moon class="w-[18px] h-[18px] fill-current" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Zm0-80q88 0 158-48.5T740-375q-20 5-40 8t-40 3q-123 0-209.5-86.5T364-660q0-20 3-40t8-40q-78 32-126.5 102T200-480q0 116 82 198t198 82Zm-10-270Z"/></svg>
-          <svg data-icon-sun class="w-[18px] h-[18px] fill-current" viewBox="0 -960 960 960"><path d="M480-360q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Zm0 80q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Zm326-268Z"/></svg>
+          <svg data-icon-moon class="w-[18px] h-[18px] fill-current" viewbox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Zm0-80q88 0 158-48.5T740-375q-20 5-40 8t-40 3q-123 0-209.5-86.5T364-660q0-20 3-40t8-40q-78 32-126.5 102T200-480q0 116 82 198t198 82Zm-10-270Z"></path></svg>
+          <svg data-icon-sun class="w-[18px] h-[18px] fill-current" viewbox="0 -960 960 960"><path d="M480-360q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Zm0 80q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Zm326-268Z"></path></svg>
         </span>
       </button>
       <a class="inline-flex items-center justify-center gap-2 h-10 w-10 min-[360px]:w-auto min-[360px]:px-2 lg:px-4 rounded-lg bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors" href="#request" aria-label="Request invite">
         <span class="hidden min-[360px]:inline">Request invite</span>
-        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
       </a>
       <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 rounded-lg border border-hairline flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path></svg>
       </button>
     </div>
   </div>
   <div id="mobile-menu" class="hidden lg:hidden bg-surface border-t border-hairline">
-    <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-1">
-        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-primary font-semibold bg-surface-container" href="index.html">Home</a>
-        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="index.html#how-it-works">How it works</a>
-        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="index.html#features">Features</a>
-        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="pricing.html">Pricing</a>
-        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="security.html">Security</a>
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-1 ix-rail">
+        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-primary font-semibold bg-surface-container" href="#top">Home</a>
+        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="#how-it-works">How it works</a>
+        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="#features">Features</a>
+        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="#pricing">Pricing</a>
+        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="#privacy">Security</a>
         <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="about.html">About</a>
     </nav>
   </div>
 </header>
 
-<main class="w-full pt-20">
+<main class="w-full pt-20" id="content" tabindex="-1">
   <!-- Status strip -->
-  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-8 pb-3">
+  <!-- Hero -->
+  <section id="hero" class="ix-cover" aria-labelledby="cover-title"><section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-8 pb-3 ix-rail" id="beta-status">
     <div class="flex items-center justify-between flex-wrap gap-4">
       <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#ecfdf5] border border-[#a7f3d0]/60">
-        <span class="w-2 h-2 rounded-full bg-[#10b981] animate-pulse"></span>
+        <span class="w-2 h-2 rounded-full bg-[#10b981]"></span>
         <span class="font-label text-[11px] tracking-wide text-[#047857] uppercase font-bold">Private beta for India · invite only</span>
       </div>
       <div class="hidden sm:flex items-center gap-3 text-secondary font-label text-label-sm">
-        <span class="flex items-center gap-1.5 font-medium"><svg class="w-4 h-4 text-[#047857]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> Zero bank credentials</span>
+        <span class="flex items-center gap-1.5 font-medium"><svg class="w-4 h-4 text-[#047857]" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg> Zero bank credentials</span>
         <span class="text-outline-variant">•</span>
         <span class="font-medium">Bank alerts from 21 Indian banks</span>
       </div>
     </div>
   </section>
 
-  <!-- Hero -->
-  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-6 pb-20 relative">
-    <div class="absolute -top-16 left-1/4 w-[540px] h-[540px] rounded-full bg-gradient-to-tr from-[#fef08a]/35 via-[#e0e7ff]/30 to-transparent blur-3xl -z-10 pointer-events-none glow-pulse"></div>
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-      <div class="lg:col-span-7 flex flex-col items-start">
-        <h1 class="font-display text-[42px] leading-[48px] lg:text-[58px] lg:leading-[64px] text-primary tracking-[-0.035em] font-extrabold">
+  <div class="ix-cover-copy">
+  <p class="ix-kicker">Your read-only AI money assistant</p>
+  <h1 class="ix-title" id="cover-title">Can I <em>afford it?</em></h1>
+  <p class="ix-cover-lead">Ask Yomo about payday, bills and weekend plans.</p>
+  <div class="ix-cover-actions">
+    <a class="ix-cover-primary" href="#try-yomo">Try the sample ledger</a>
+    <a class="ix-cover-roast" href="#try-yomo" data-open-roast>Try Roast Mode</a>
+  </div>
+</div>
+<div class="ix-orbit" aria-hidden="true">
+  <div class="ix-signal ix-signal-payday"><span>Payday</span><b>6 days</b><span>Salary on the 25th</span></div>
+  <div class="ix-signal ix-signal-bill"><span>Electricity bill</span><b>₹1,420</b><span>Set aside</span></div>
+  <div class="ix-signal ix-signal-mascot"><img src="assets/mascot.png" alt="" width="84" height="84"><span>Yomo</span></div>
+  <div class="ix-signal ix-signal-result"><span>Weekend plans</span><b>₹3,400</b><span>Available to spend</span></div>
+</div>
+<div class="ix-cover-caption">
+  <span>Sample ledger</span>
+  <button type="button" id="replay-intro">Replay motion</button>
+</div>
+</section><section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-6 pb-20 relative ix-rail" id="product-demo">
+    <div class="absolute -top-16 left-1/4 w-[540px] h-[540px] rounded-full bg-gradient-to-tr from-[#fef08a]/35 via-[#e0e7ff]/30 to-transparent blur-3xl -z-10 pointer-events-none"></div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center ix-hero-grid">
+      <div class="lg:col-span-7 flex flex-col items-start ix-hero-copy">
+        <h2 class="font-display text-[42px] leading-[48px] lg:text-[58px] lg:leading-[64px] text-primary tracking-[-0.035em] font-extrabold ix-original-title">
           Money makes sense when your assistant
           <span class="relative inline-block whitespace-nowrap"><span class="relative z-10">actually reads</span><span class="absolute -bottom-1 left-0 w-full h-1 bg-[#fef08a] -z-0 rounded-sm"></span></span>
           the numbers.
-        </h1>
+        </h2>
         <p class="mt-6 font-body text-[17px] leading-[26px] text-secondary max-w-2xl">
           Yomo reads the bank alerts already sitting in your Gmail, the statements you forward, and — on Android — the bank SMS on your phone. Then it answers what you can spend, what you owe and where the money went. No bank logins. No OTPs. No spam.
         </p>
 
-        <div class="mt-8 flex items-start gap-4 p-4 lg:p-5 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft max-w-xl w-full relative">
-          <div class="relative shrink-0 mascot-float">
-            <div class="absolute inset-0 rounded-2xl bg-[#e6007e]/15 blur-md -z-10"></div>
-            <div class="w-20 h-20 rounded-2xl bg-surface-container-low border border-hairline p-1.5 flex items-center justify-center overflow-hidden">
-              <img alt="Yomo assistant" class="w-full h-full object-cover rounded-xl" src="assets/mascot.png"/>
-            </div>
-            <span class="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#10b981] ring-2 ring-white">
-              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-            </span>
-          </div>
-          <div class="flex flex-col flex-1 pl-1">
-            <div class="flex items-center gap-2 mb-1">
-              <span class="font-label text-[12px] text-primary uppercase font-bold tracking-wider">Yomo pulse</span>
-              <span class="text-[10px] px-2 py-0.5 rounded-full bg-[#ecfdf5] text-[#047857] font-bold border border-[#a7f3d0]/60">Illustrative</span>
-            </div>
-            <p class="font-body text-body-md text-primary leading-relaxed">
-              "Safe to spend today <span class="font-semibold tnum text-primary bg-[#fef9c3]/70 px-1 py-0.5 rounded">₹1,180</span>. Netflix <span class="font-semibold tnum text-primary">₹799</span> tomorrow. Goa trip savings 62% done."
-            </p>
-            <div class="mt-2 flex items-center gap-3 text-[11px] text-secondary font-medium">
-              <span class="flex items-center gap-1 text-[#047857]"><span class="w-1.5 h-1.5 rounded-full bg-[#10b981]"></span> Read-only feed</span>
-              <span class="text-outline-variant">•</span>
-              <span>Every number computed in the app</span>
-            </div>
-          </div>
         </div>
 
-        <div class="mt-8 flex flex-col gap-2 w-full max-w-lg" id="request">
-          <form class="flex flex-col sm:flex-row items-stretch gap-3 w-full" data-waitlist data-subject="Yomo invite request" data-plan="Free">
-        <input class="flex-1 h-14 px-4 bg-surface-container-lowest text-primary placeholder:text-secondary rounded-xl font-body text-body-md border border-hairline focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Enter your email" type="email" required aria-label="Your email"/>
-        <button class="h-14 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-all shadow-[0_4px_16px_rgba(16,18,34,0.18)] hover:-translate-y-0.5 flex items-center justify-center gap-2 btn-shimmer" type="submit">
-          Request invite
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-        </button>
-      </form>
-      <p data-sent class="hidden mt-2 font-body text-body-sm text-[#047857]">Your mail app is opening with the request ready — send it and we'll reply from hello@prasthana.in.</p>
-        </div>
-        <div class="mt-3 flex items-center gap-3 text-secondary font-body text-body-sm">
-          <span>Not ready yet?</span>
-          <a class="text-primary font-semibold hover:underline inline-flex items-center gap-1 transition-colors" href="#how-it-works">
-            See how it reads your data
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="lg:col-span-5 relative">
-        <div class="absolute -top-12 -right-8 w-80 h-80 rounded-full bg-[#fef9c3]/50 blur-3xl -z-10"></div>
-        <div class="absolute -bottom-8 -left-8 w-80 h-80 rounded-full bg-[#eef2ff]/70 blur-3xl -z-10"></div>
-        <div class="flex flex-col gap-4">
-          <div class="bg-surface-container-lowest rounded-2xl p-5 shadow-soft border border-hairline">
+      <div class="lg:col-span-5 relative ix-demo" id="try-yomo" tabindex="-1">
+        <div class="ix-demo-top"><div><b>Ask Yomo</b><span>Sample ledger</span></div>
+<img class="ix-sticker" src="assets/mascot.png" alt="" width="68" height="68"></div>
+<div class="ix-switch" data-scenario-switch aria-label="Sample questions">
+<button type="button" aria-controls="demo-panel-0" aria-pressed="true">Weekend plans</button>
+<button type="button" aria-controls="demo-panel-1" aria-pressed="false">Payday runway</button>
+<button type="button" aria-controls="demo-panel-2" aria-pressed="false">Tax check</button>
+<button type="button" class="ix-roast-tab" aria-controls="demo-panel-3" aria-pressed="false">Roast Mode</button>
+</div>
+<div class="absolute -top-12 -right-8 w-80 h-80 rounded-full bg-[#fef9c3]/50 blur-3xl -z-10 ix-old-glow"></div>
+        <div class="absolute -bottom-8 -left-8 w-80 h-80 rounded-full bg-[#eef2ff]/70 blur-3xl -z-10 ix-old-glow"></div>
+        <div class="flex flex-col gap-4 ix-demo-stack">
+          <div class="bg-surface-container-lowest rounded-2xl p-5 shadow-soft border border-hairline ix-demo-panel" data-scenario-panel="0" id="demo-panel-0">
             <div class="flex items-center justify-between pb-3 border-b border-hairline">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full bg-[#10b981] animate-pulse"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-[#10b981]"></span>
                 <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Ledger chat · example</span>
               </div>
               <span class="font-body text-body-sm text-secondary tnum font-medium">11:42 AM</span>
@@ -232,19 +148,19 @@ tailwind.config = {
             </div>
             <div class="flex items-start gap-3">
               <div class="w-9 h-9 rounded-xl bg-surface-container-low border border-hairline shrink-0 p-0.5 overflow-hidden">
-                <img alt="Yomo" class="w-full h-full object-cover rounded-lg" src="assets/mascot.png"/>
+                <img alt="Yomo" class="w-full h-full object-cover rounded-lg" src="assets/mascot.png">
               </div>
               <div class="bg-surface-container-lowest rounded-2xl rounded-tl-none p-4 font-body text-body-md text-primary border border-hairline flex-1">
                 <p class="leading-relaxed">Safe to spend today is <span class="font-semibold tnum">₹1,180</span>. Payday is the 25th — 6 days away. That leaves <span class="font-semibold text-[#047857] tnum">₹3,400</span> of weekend headroom once the pending electricity bill (<span class="tnum font-medium">₹1,420</span>) is set aside.</p>
                 <div class="mt-2.5 pt-2 border-t border-hairline flex items-center justify-between text-body-sm text-secondary">
                   <span>From 2 bank feeds</span>
-                  <span class="text-[#047857] font-semibold flex items-center gap-1"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg> Verified</span>
+                  <span class="text-[#047857] font-semibold flex items-center gap-1"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg> Verified</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="bg-surface-container-lowest rounded-2xl p-5 shadow-soft border border-hairline">
+          <div class="bg-surface-container-lowest rounded-2xl p-5 shadow-soft border border-hairline ix-demo-panel" data-scenario-panel="1" id="demo-panel-1">
             <div class="flex items-center justify-between mb-4">
               <div>
                 <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Pacing engine</span>
@@ -271,17 +187,17 @@ tailwind.config = {
             </div>
             <div class="mt-3.5 p-3 rounded-xl bg-surface-container-low border border-hairline flex items-center justify-between">
               <div class="flex items-center gap-2.5">
-                <span class="w-2 h-2 rounded-full bg-[#e11d48] animate-ping"></span>
+                <span class="w-2 h-2 rounded-full bg-[#e11d48]"></span>
                 <span class="font-body text-body-sm text-primary">Upcoming: <strong class="font-semibold">Netflix India</strong></span>
               </div>
               <span class="font-body text-body-sm font-bold text-primary tnum">₹799 · 26 Nov</span>
             </div>
           </div>
 
-          <div class="bg-surface-container-lowest rounded-2xl p-5 shadow-soft border border-hairline">
+          <div class="bg-surface-container-lowest rounded-2xl p-5 shadow-soft border border-hairline ix-demo-panel" data-scenario-panel="2" id="demo-panel-2">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-6 h-6 rounded-lg bg-[#f3e8ff] text-[#7e22ce] flex items-center justify-center"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z"/></svg></span>
+                <span class="w-6 h-6 rounded-lg bg-[#f3e8ff] text-[#7e22ce] flex items-center justify-center"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z"></path></svg></span>
                 <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Old vs new regime</span>
               </div>
               <span class="font-label text-label-sm text-[#047857] font-bold bg-[#ecfdf5] border border-[#a7f3d0]/60 px-2.5 py-0.5 rounded-full">Pro</span>
@@ -297,16 +213,85 @@ tailwind.config = {
               </div>
             </div>
           </div>
+        <article class="ix-demo-panel ix-roast" data-scenario-panel="3" id="demo-panel-3" aria-labelledby="roast-title">
+  <div class="ix-roast-top">
+    <img src="assets/mascot.png" alt="" width="42" height="42">
+    <div><h2 id="roast-title">Roast Mode</h2><span>Yomo · Hinglish sample</span></div>
+  </div>
+  <div class="ix-roast-reply" id="roast-reply" aria-live="polite">
+    <p class="ix-roast-quote" id="roast-quote" lang="hi-Latn">Bastian ka plan ban gaya. Bijli ka bill bina invite ke aa gaya.</p>
+    <p class="ix-roast-fact" id="roast-fact" lang="hi-Latn">₹1,420 bill ke liye side mein rakho. Weekend ke liye ₹3,400 bachega.</p>
+  </div>
+  <button class="ix-mini ix-roast-next" id="roast-next" type="button">Another roast</button>
+</article>
+</div>
+      <div class="ix-replay-area" id="weekend-calculation">
+  <div class="ix-calc-top">
+    <span class="ix-label">Weekend headroom</span>
+    <button type="button" class="ix-mini" id="replay-demo">Run calculation</button>
+  </div>
+  <div class="ix-receipt" aria-label="Weekend spending calculation">
+    <div data-beat="1"><span>Weekend pool</span><b>₹4,820</b></div>
+    <div data-beat="2"><span>Electricity set aside</span><b>−₹1,420</b></div>
+    <div data-beat="3"><span>Available this weekend</span><b>₹3,400</b></div>
+  </div>
+  <details class="ix-demo-math"><summary>Show the math</summary>
+    <p>The sample weekend pool is ₹4,820. Reserve ₹1,420 for the electricity bill and ₹3,400 remains for weekend plans. Today's ₹1,180 is the separate daily amount in this example.</p>
+  </details>
+  <div id="calc-status" class="ix-sr" aria-live="polite"></div>
+</div>
+</div>
+    <div class="ix-hero-extras"><div class="mt-8 flex items-start gap-4 p-4 lg:p-5 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft max-w-xl w-full relative ix-pulse">
+          <div class="relative shrink-0">
+            <div class="absolute inset-0 rounded-2xl bg-[#e6007e]/15 blur-md -z-10"></div>
+            <div class="w-20 h-20 rounded-2xl bg-surface-container-low border border-hairline p-1.5 flex items-center justify-center overflow-hidden">
+              <img alt="Yomo assistant" class="w-full h-full object-cover rounded-xl" src="assets/mascot.png">
+            </div>
+            <span class="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#10b981] ring-2 ring-white">
+              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>
+            </span>
+          </div>
+          <div class="flex flex-col flex-1 pl-1">
+            <div class="flex items-center gap-2 mb-1">
+              <span class="font-label text-[12px] text-primary uppercase font-bold tracking-wider">Yomo pulse</span>
+              <span class="text-[10px] px-2 py-0.5 rounded-full bg-[#ecfdf5] text-[#047857] font-bold border border-[#a7f3d0]/60">Illustrative</span>
+            </div>
+            <p class="font-body text-body-md text-primary leading-relaxed">
+              "Safe to spend today <span class="font-semibold tnum text-primary bg-[#fef9c3]/70 px-1 py-0.5 rounded">₹1,180</span>. Netflix <span class="font-semibold tnum text-primary">₹799</span> tomorrow. Goa trip savings 62% done."
+            </p>
+            <div class="mt-2 flex items-center gap-3 text-[11px] text-secondary font-medium">
+              <span class="flex items-center gap-1 text-[#047857]"><span class="w-1.5 h-1.5 rounded-full bg-[#10b981]"></span> Read-only feed</span>
+              <span class="text-outline-variant">•</span>
+              <span>Every number computed in the app</span>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
+
+        <div class="mt-8 flex flex-col gap-2 w-full max-w-lg" id="request">
+          <form class="flex flex-col sm:flex-row items-stretch gap-3 w-full" data-waitlist data-subject="Yomo invite request" data-plan="Free" action="mailto:hello@prasthana.in" method="post" enctype="text/plain">
+        <label for="invite-email-0" class="ix-sr">Your email</label><input class="flex-1 h-14 px-4 bg-surface-container-lowest text-primary placeholder:text-secondary rounded-xl font-body text-body-md border border-hairline focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Enter your email" type="email" required aria-label="Your email" id="invite-email-0" name="email" autocomplete="email">
+        <button class="h-14 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-all shadow-[0_4px_16px_rgba(16,18,34,0.18)] hover:-translate-y-0.5 flex items-center justify-center gap-2" type="submit">
+          Request invite
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+        </button>
+      </form>
+      <p data-sent class="hidden mt-2 font-body text-body-sm text-[#047857]">Your mail app is opening with the request ready — send it and we'll reply from <a href="mailto:hello@prasthana.in" class="">hello@prasthana.in</a>.</p>
+        </div>
+        <div class="mt-3 flex items-center gap-3 text-secondary font-body text-body-sm">
+          <span>Not ready yet?</span>
+          <a class="text-primary font-semibold hover:underline inline-flex items-center gap-1 transition-colors" href="#how-it-works">
+            See how it reads your data
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg>
+          </a>
+        </div>
+      </div></div>
   </section>
 
   <div class="w-full max-w-7xl mx-auto px-6 lg:px-12"><div class="w-full h-px bg-hairline"></div></div>
 
   <!-- How it works -->
-  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-24" id="how-it-works">
-    <div class="flex flex-col items-center text-center max-w-2xl mx-auto mb-16 rise">
+  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-24 ix-rail" id="how-it-works">
+    <div class="flex flex-col items-center text-center max-w-2xl mx-auto mb-16">
       <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#fef9c3] border border-[#fde047]/60 text-primary mb-3">
         <span class="font-label text-label-sm uppercase font-bold tracking-wider">Read-only, all the way down</span>
       </div>
@@ -315,10 +300,24 @@ tailwind.config = {
         Yomo never logs into your bank. It reads the alerts and documents that already reach you — and only the ones you point it at.
       </p>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between rise">
+    <div class="ix-process">
+  <div class="ix-process-head"><div><span class="ix-label">Read-only walkthrough</span><p>Follow a sample payment from alert to answer.</p></div>
+  <button type="button" class="ix-mini" id="walk-play">Play walkthrough</button></div>
+  <div class="ix-process-lane">
+    <div class="ix-process-track" aria-hidden="true">
+      <span class="ix-process-progress"></span>
+      <span class="ix-payment-travel"><span class="ix-payment-token"><span>₹</span><span class="ix-payment-digits">340</span></span></span>
+    </div>
+    <div data-walk-state="1"><strong>Bank alert</strong><span>UPI payment · ₹340</span></div>
+    <div data-walk-state="2"><strong>Ledger entry</strong><span>Third Wave Coffee · Dining</span></div>
+    <div data-walk-state="3"><strong>Yomo answer</strong><span>₹340 added to dining spend</span></div>
+  </div>
+  <div class="ix-sr" id="walk-status" aria-live="polite"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between" data-walk-step="1">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-surface-container-low border border-hairline flex items-center justify-center text-primary mb-6"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+          <div class="w-12 h-12 rounded-xl bg-surface-container-low border border-hairline flex items-center justify-center text-primary mb-6"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg></div>
           <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Step 01</span>
           <h3 class="font-headline text-headline-sm text-primary mt-1 mb-3 font-bold">You connect a read-only feed</h3>
           <p class="font-body text-body-md text-secondary leading-relaxed">
@@ -328,13 +327,13 @@ tailwind.config = {
         <div class="mt-6 p-3.5 bg-surface-container-low rounded-xl border border-hairline">
           <div class="flex items-center gap-2 text-body-sm text-secondary">
             <span class="w-2 h-2 rounded-full bg-[#10b981]"></span>
-            <span class="font-mono text-primary font-semibold text-xs">you@goyomo.in</span>
+            <span class="font-mono text-primary font-semibold text-xs"><a href="mailto:you@goyomo.in" class="">you@goyomo.in</a></span>
           </div>
         </div>
       </div>
-      <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between rise rise-1">
+      <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between" data-walk-step="2">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-[#ecfdf5] border border-[#a7f3d0]/60 flex items-center justify-center text-[#047857] mb-6"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+          <div class="w-12 h-12 rounded-xl bg-[#ecfdf5] border border-[#a7f3d0]/60 flex items-center justify-center text-[#047857] mb-6"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg></div>
           <span class="font-label text-label-sm text-[#047857] uppercase font-bold tracking-wider">Step 02</span>
           <h3 class="font-headline text-headline-sm text-primary mt-1 mb-3 font-bold">Yomo reads the numbers</h3>
           <p class="font-body text-body-md text-secondary leading-relaxed">
@@ -346,9 +345,9 @@ tailwind.config = {
           <span class="font-label text-label-sm text-[#e53935] font-bold">none</span>
         </div>
       </div>
-      <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between rise rise-2">
+      <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between" data-walk-step="3">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-[#fef9c3] border border-[#fde047]/70 flex items-center justify-center text-primary mb-6"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg></div>
+          <div class="w-12 h-12 rounded-xl bg-[#fef9c3] border border-[#fde047]/70 flex items-center justify-center text-primary mb-6"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg></div>
           <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Step 03</span>
           <h3 class="font-headline text-headline-sm text-primary mt-1 mb-3 font-bold">You ask, Yomo answers</h3>
           <p class="font-body text-body-md text-secondary leading-relaxed">
@@ -365,8 +364,8 @@ tailwind.config = {
 
   <!-- Features -->
   <section class="w-full bg-surface-container-low py-24 border-y border-hairline" id="features">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 rise">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 ix-rail">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
         <div>
           <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Built for Indian money</span>
           <h2 class="font-headline text-[32px] leading-[40px] text-primary font-extrabold mt-2 tracking-tight">Discipline without manual accounting.</h2>
@@ -375,11 +374,11 @@ tailwind.config = {
           Salary dates, UPI, credit-card cycles, CAS statements and two tax regimes — the parts of Indian money that spreadsheets never quite survive.
         </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between rise">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 ix-feature-grid">
+        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between ix-feature" id="feature-pacing">
           <div>
             <div class="flex items-center justify-between mb-6">
-              <span class="w-10 h-10 rounded-xl bg-[#eef2ff] flex items-center justify-center text-primary border border-hairline"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span>
+              <span class="w-10 h-10 rounded-xl bg-[#eef2ff] flex items-center justify-center text-primary border border-hairline"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></span>
               <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Salary pacing</span>
             </div>
             <h3 class="font-headline text-headline-md text-primary font-bold">Safe to spend &amp; pacing</h3>
@@ -400,11 +399,17 @@ tailwind.config = {
               <span class="text-[#047857] font-bold tnum">₹1,295/day runway</span>
             </div>
           </div>
-        </div>
-        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between rise rise-1">
+        <details class="ix-disclose">
+  <summary>Try an extra purchase</summary>
+  <label for="extra-spend">Sample purchase <output id="extra-amount" for="extra-spend">₹0</output></label>
+  <input id="extra-spend" type="range" min="0" max="5000" step="250" value="0">
+  <p>Remaining discretionary balance <output id="extra-result" for="extra-spend">₹14,250</output></p>
+</details>
+</div>
+        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between ix-feature" id="feature-holdings">
           <div>
             <div class="flex items-center justify-between mb-6">
-              <span class="w-10 h-10 rounded-xl bg-[#ecfdf5] flex items-center justify-center text-[#047857] border border-[#a7f3d0]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg></span>
+              <span class="w-10 h-10 rounded-xl bg-[#ecfdf5] flex items-center justify-center text-[#047857] border border-[#a7f3d0]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg></span>
               <span class="font-label text-label-sm text-[#047857] uppercase font-bold tracking-wider">Consolidated holdings</span>
             </div>
             <h3 class="font-headline text-headline-md text-primary font-bold">Portfolio &amp; net worth</h3>
@@ -426,11 +431,15 @@ tailwind.config = {
               <span class="text-[#047857] font-bold tnum">+16.4% XIRR</span>
             </div>
           </div>
-        </div>
-        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between rise">
+        <details class="ix-disclose"><summary>Show holding mix</summary>
+<p><strong>₹7,00,460</strong> across both displayed holdings.</p>
+<div class="ix-allocation" aria-hidden="true"><span></span><span></span></div>
+<p>Parag Parikh Flexi Cap 68.9% · Nifty 50 Index Direct 31.1%</p></details>
+</div>
+        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between ix-feature" id="feature-tax">
           <div>
             <div class="flex items-center justify-between mb-6">
-              <span class="w-10 h-10 rounded-xl bg-[#fef9c3] flex items-center justify-center text-primary border border-[#fde047]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z"/></svg></span>
+              <span class="w-10 h-10 rounded-xl bg-[#fef9c3] flex items-center justify-center text-primary border border-[#fde047]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z"></path></svg></span>
               <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Pro plan</span>
             </div>
             <h3 class="font-headline text-headline-md text-primary font-bold">Old vs new tax regime</h3>
@@ -450,11 +459,14 @@ tailwind.config = {
               <span class="font-body text-body-sm text-[#047857] font-bold mt-1 block">Saves ₹41,912</span>
             </div>
           </div>
-        </div>
-        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between rise rise-1">
+        <details class="ix-disclose"><summary>Show the difference</summary>
+<p class="tnum">₹1,84,320 − ₹1,42,408 = <strong>₹41,912</strong></p>
+<p>Difference between the two illustrated totals.</p></details>
+</div>
+        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between ix-feature" id="feature-merchant">
           <div>
             <div class="flex items-center justify-between mb-6">
-              <span class="w-10 h-10 rounded-xl bg-[#f3e8ff] flex items-center justify-center text-[#7e22ce] border border-[#d8b4fe]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/></svg></span>
+              <span class="w-10 h-10 rounded-xl bg-[#f3e8ff] flex items-center justify-center text-[#7e22ce] border border-[#d8b4fe]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path></svg></span>
               <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Merchant intelligence</span>
             </div>
             <h3 class="font-headline text-headline-md text-primary font-bold">Auto-categorisation you can correct</h3>
@@ -472,23 +484,28 @@ tailwind.config = {
             </div>
             <div class="flex items-center justify-between text-body-sm text-secondary pt-1 border-t border-hairline">
               <div class="flex items-center gap-1.5">
-                <div class="w-4 h-4 rounded overflow-hidden shrink-0"><img alt="" class="w-full h-full object-cover" src="assets/mascot.png"/></div>
+                <div class="w-4 h-4 rounded overflow-hidden shrink-0"><img alt="" class="w-full h-full object-cover" src="assets/mascot.png"></div>
                 <span class="text-[12px] text-[#047857] font-medium">Dining · auto-confirmed</span>
               </div>
-              <span class="text-[11px] text-primary font-bold underline">Change</span>
+              <button class="text-[11px] text-primary font-bold underline ix-category-button" type="button" id="change-category" aria-controls="merchant-picker" aria-expanded="false">Change</button>
             </div>
           </div>
-        </div>
+        <div class="ix-disclose" id="merchant-picker" hidden>
+<label for="merchant-category">Sample transaction category</label>
+<select id="merchant-category"><option>Dining</option><option>Groceries</option><option>Other</option></select>
+<p id="category-result" aria-live="polite"></p>
+</div>
+</div>
       </div>
     </div>
   </section>
 
   <!-- Privacy -->
-  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-24" id="privacy">
-    <div class="bg-surface-container-lowest rounded-3xl p-8 lg:p-14 border border-hairline shadow-soft relative overflow-hidden rise">
+  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-24 ix-rail" id="privacy">
+    <div class="bg-surface-container-lowest rounded-3xl p-8 lg:p-14 border border-hairline shadow-soft relative overflow-hidden">
       <div class="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-[#fef9c3]/40 blur-3xl pointer-events-none"></div>
       <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-surface-container-low border border-hairline mb-6">
-        <div class="w-6 h-6 rounded-lg overflow-hidden border border-hairline"><img alt="" class="w-full h-full object-cover" src="assets/mascot.png"/></div>
+        <div class="w-6 h-6 rounded-lg overflow-hidden border border-hairline"><img alt="" class="w-full h-full object-cover" src="assets/mascot.png"></div>
         <span class="font-label text-label-sm text-primary uppercase font-bold tracking-wider">Read-only, always</span>
       </div>
       <h2 class="font-headline text-[32px] leading-[40px] text-primary font-extrabold max-w-2xl tracking-tight">
@@ -500,7 +517,7 @@ tailwind.config = {
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12 pt-8 border-t border-hairline">
         <div class="bg-surface-container-low p-6 lg:p-7 rounded-2xl border border-hairline">
           <div class="flex items-center gap-2 mb-4">
-            <div class="w-6 h-6 rounded-full bg-[#ecfdf5] border border-[#a7f3d0] text-[#047857] flex items-center justify-center"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg></div>
+            <div class="w-6 h-6 rounded-full bg-[#ecfdf5] border border-[#a7f3d0] text-[#047857] flex items-center justify-center"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg></div>
             <h3 class="font-headline text-headline-sm text-primary font-bold">What Yomo keeps</h3>
           </div>
           <ul class="flex flex-col gap-3 font-body text-body-md text-secondary">
@@ -512,7 +529,7 @@ tailwind.config = {
         </div>
         <div class="bg-surface-container-low p-6 lg:p-7 rounded-2xl border border-hairline">
           <div class="flex items-center gap-2 mb-4">
-            <div class="w-6 h-6 rounded-full bg-[#fee2e2] border border-[#fca5a5] text-[#ef4444] flex items-center justify-center"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"/></svg></div>
+            <div class="w-6 h-6 rounded-full bg-[#fee2e2] border border-[#fca5a5] text-[#ef4444] flex items-center justify-center"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"></path></svg></div>
             <h3 class="font-headline text-headline-sm text-primary font-bold">What Yomo never keeps</h3>
           </div>
           <ul class="flex flex-col gap-3 font-body text-body-md text-secondary">
@@ -525,7 +542,7 @@ tailwind.config = {
       </div>
       <div class="mt-8 p-5 lg:p-6 rounded-2xl bg-surface-container-low border border-hairline flex flex-col sm:flex-row items-center justify-between gap-4">
         <div class="flex items-center gap-3.5">
-          <div class="w-10 h-10 rounded-xl bg-surface-container-lowest border border-hairline flex items-center justify-center text-primary shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg></div>
+          <div class="w-10 h-10 rounded-xl bg-surface-container-lowest border border-hairline flex items-center justify-center text-primary shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg></div>
           <div>
             <h4 class="font-label text-label-lg text-primary font-bold">Your data is yours. Period.</h4>
             <p class="font-body text-body-sm text-secondary">Export your ledger as CSV whenever you want, or delete everything from Settings — no email, no waiting.</p>
@@ -533,7 +550,7 @@ tailwind.config = {
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <span class="text-[12px] font-bold text-[#047857] bg-[#ecfdf5] border border-[#a7f3d0]/80 px-3.5 py-1.5 rounded-xl flex items-center gap-1.5">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg> Export &amp; delete in-app
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg> Export &amp; delete in-app
           </span>
         </div>
       </div>
@@ -542,53 +559,57 @@ tailwind.config = {
 
   <!-- Pricing -->
   <section class="w-full bg-surface-container py-24 px-6 lg:px-12" id="pricing">
-    <div class="max-w-7xl mx-auto">
-      <div class="flex flex-col items-center text-center max-w-2xl mx-auto mb-14 rise">
+    <div class="max-w-7xl mx-auto ix-rail">
+      <div class="flex flex-col items-center text-center max-w-2xl mx-auto mb-14">
         <span class="font-label text-label-sm uppercase tracking-wider text-secondary font-bold">Pricing</span>
         <h2 class="font-headline text-[32px] leading-[40px] text-primary font-extrabold mt-2 tracking-tight">Start free. Pay when you want the whole picture.</h2>
         <p class="font-body text-body-lg text-secondary mt-3">Three plans, monthly or yearly. Deleting your data, exporting it and correcting a transaction are never paid features.</p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
-        <div class="bg-surface-container-lowest rounded-2xl p-7 border border-hairline flex flex-col justify-between rise">
+      <div class="ix-switch ix-billing" id="billing-mode" aria-label="Billing view">
+<button type="button" aria-pressed="true" data-billing="monthly">Monthly</button>
+<button type="button" aria-pressed="false" data-billing="yearly">Yearly</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <div class="bg-surface-container-lowest rounded-2xl p-7 border border-hairline flex flex-col justify-between">
           <div>
             <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Free</span>
             <div class="mt-3 flex items-baseline gap-1"><span class="font-headline text-[34px] leading-[40px] font-extrabold text-primary tnum">₹0</span><span class="font-body text-body-sm text-secondary">/ forever</span></div>
             <p class="font-body text-body-md text-secondary mt-2">Enough to see whether the numbers land.</p>
             <ul class="mt-6 flex flex-col gap-3 font-body text-body-md text-primary">
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>5 questions a day, 30 days of history</span></li>
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Safe-to-spend and budgets</span></li>
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>One goal and totals in the weekly digest</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>5 questions a day, 30 days of history</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>Safe-to-spend and budgets</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>One goal and totals in the weekly digest</span></li>
             </ul>
           </div>
           <a class="mt-8 h-12 rounded-xl border border-hairline bg-surface-container-lowest text-primary font-label text-label-lg flex items-center justify-center hover:bg-surface-container transition-colors" href="pricing.html">See what Free includes</a>
         </div>
-        <div class="bg-primary-container text-on-primary rounded-2xl p-7 border border-white/10 flex flex-col justify-between shadow-lift relative overflow-hidden rise rise-1">
+        <div class="bg-primary-container text-on-primary rounded-2xl p-7 border border-white/10 flex flex-col justify-between shadow-lift relative overflow-hidden">
           <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-[#fde047]/15 blur-3xl pointer-events-none"></div>
           <div class="relative">
             <div class="flex items-center justify-between">
               <span class="font-label text-label-sm text-tertiary-fixed uppercase font-bold tracking-wider">Plus</span>
               <span class="font-label text-[10px] px-2 py-0.5 rounded-full bg-white/10 border border-white/15 text-[#82fab0] uppercase tracking-wider font-bold">Most people</span>
             </div>
-            <div class="mt-3 flex items-baseline gap-1"><span class="font-headline text-[34px] leading-[40px] font-extrabold tnum">₹399</span><span class="font-body text-body-sm text-on-primary-container">/ month</span></div>
-            <p class="font-body text-body-sm text-on-primary-container mt-1">or ₹3,990 a year — two months free</p>
+            <div class="mt-3 flex items-baseline gap-1" data-price-period="monthly"><span class="font-headline text-[34px] leading-[40px] font-extrabold tnum">₹399</span><span class="font-body text-body-sm text-on-primary-container">/ month</span></div>
+            <p class="font-body text-body-sm text-on-primary-container mt-1" data-price-period="yearly">or ₹3,990 a year — two months free</p>
             <ul class="mt-6 flex flex-col gap-3 font-body text-body-md">
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Unlimited chat and full history</span></li>
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>The leak list — every merchant behind the spend</span></li>
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Portfolio depth: holdings, XIRR, drift</span></li>
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Every alert, the spend map and the full weekly story</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>Unlimited chat and full history</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>The leak list — every merchant behind the spend</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>Portfolio depth: holdings, XIRR, drift</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#82fab0] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>Every alert, the spend map and the full weekly story</span></li>
             </ul>
           </div>
-          <a class="mt-8 h-12 rounded-xl bg-[#82fab0] text-[#00210f] font-label text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-[#65dd96] transition-colors" href="pricing.html#plans">Choose Plus <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+          <a class="mt-8 h-12 rounded-xl bg-[#82fab0] text-[#00210f] font-label text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-[#65dd96] transition-colors" href="pricing.html#plans">Choose Plus <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
         </div>
-        <div class="bg-surface-container-lowest rounded-2xl p-7 border border-hairline flex flex-col justify-between rise rise-2">
+        <div class="bg-surface-container-lowest rounded-2xl p-7 border border-hairline flex flex-col justify-between">
           <div>
             <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Pro</span>
-            <div class="mt-3 flex items-baseline gap-1"><span class="font-headline text-[34px] leading-[40px] font-extrabold text-primary tnum">₹899</span><span class="font-body text-body-sm text-secondary">/ month</span></div>
-            <p class="font-body text-body-sm text-secondary mt-1">or ₹7,999 a year</p>
+            <div class="mt-3 flex items-baseline gap-1" data-price-period="monthly"><span class="font-headline text-[34px] leading-[40px] font-extrabold text-primary tnum">₹899</span><span class="font-body text-body-sm text-secondary">/ month</span></div>
+            <p class="font-body text-body-sm text-secondary mt-1" data-price-period="yearly">or ₹7,999 a year</p>
             <ul class="mt-6 flex flex-col gap-3 font-body text-body-md text-primary">
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Everything in Plus</span></li>
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Old vs new tax pack, with the working shown</span></li>
-              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>What-if planner and unlimited accounts</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>Everything in Plus</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>Old vs new tax pack, with the working shown</span></li>
+              <li class="flex items-start gap-2"><svg class="w-4 h-4 text-[#047857] mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg><span>What-if planner and unlimited accounts</span></li>
             </ul>
           </div>
           <a class="mt-8 h-12 rounded-xl border border-hairline bg-surface-container-lowest text-primary font-label text-label-lg flex items-center justify-center hover:bg-surface-container transition-colors" href="pricing.html#plans">Choose Pro</a>
@@ -600,60 +621,60 @@ tailwind.config = {
 
   <!-- FAQ -->
   <section class="w-full max-w-4xl mx-auto px-6 lg:px-12 py-20" id="faq">
-    <div class="text-center mb-12 rise">
+    <div class="text-center mb-12">
       <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Questions</span>
       <h2 class="font-headline text-[32px] leading-[40px] text-primary font-extrabold mt-2 tracking-tight">The ones people actually ask</h2>
     </div>
     <div class="flex flex-col gap-4">
-      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft rise">
+      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between cursor-pointer select-none gap-4">
           <h3 class="font-headline text-[17px] text-primary font-bold">How does Yomo read my bank data without my bank password?</h3>
-          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span>
+          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
           Four read-only lanes: your Gmail bank alerts through Google's read-only OAuth, a private forwarding address on <span class="text-primary font-semibold">goyomo.in</span> that you point bank emails at, statement PDFs and CSVs you upload or share, and — on Android — an on-device reader that only sends messages from allowlisted bank senders. No bank login, no OTP, and no screen scraping at any point.
         </p>
       </details>
-      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft rise">
+      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between cursor-pointer select-none gap-4">
           <h3 class="font-headline text-[17px] text-primary font-bold">Can Yomo move money or place orders?</h3>
-          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span>
+          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
           Never. There is no payment, transfer or order-placement code in the product. It cannot reach a UPI switch, a bank API or a broker's order endpoint. Yomo is an analytical observer — it reads numbers and explains them.
         </p>
       </details>
-      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft rise">
+      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between cursor-pointer select-none gap-4">
           <h3 class="font-headline text-[17px] text-primary font-bold">Which banks and brokers work today?</h3>
-          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span>
+          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
           Bank alerts are recognised from 21 Indian banks — HDFC, ICICI, SBI, Axis, Kotak, PNB, Bank of Baroda, IDBI, IndusInd, Yes, Canara, Union, Federal, IDFC First, AU, Bank of India, Indian Overseas, UCO, Indian, Central and Standard Chartered. Statement files parse for HDFC, ICICI, SBI, Axis, Kotak and Standard Chartered plus credit-card statements, and CAS from CAMS/KFintech, NSDL and CDSL. Broker reads cover Zerodha, Groww and INDmoney.
         </p>
       </details>
-      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft rise">
+      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between cursor-pointer select-none gap-4">
           <h3 class="font-headline text-[17px] text-primary font-bold">Do I have to give Yomo my phone's SMS access?</h3>
-          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span>
+          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
           Only if you want the Android app to catch UPI spends as they happen — and then only messages from allowlisted bank senders are read. Personal SMS and OTPs never leave the phone. The web app works without any SMS access at all.
         </p>
       </details>
-      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft rise">
+      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between cursor-pointer select-none gap-4">
           <h3 class="font-headline text-[17px] text-primary font-bold">How do I export or delete everything?</h3>
-          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span>
+          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
-          Both live in Settings. The CSV export is immediate; "Delete my data" permanently removes your transactions, holdings, chat history and connected feeds. Server backups roll off within 14 days. If you would rather ask a human, <a class="text-primary font-semibold underline" href="mailto:hello@prasthana.in?subject=Data%20Deletion%20Request">email hello@prasthana.in</a> and we'll confirm in writing.
+          Both live in Settings. The CSV export is immediate; "Delete my data" permanently removes your transactions, holdings, chat history and connected feeds. Server backups roll off within 14 days. If you would rather ask a human, <a class="text-primary font-semibold underline" href="mailto:hello@prasthana.in?subject=Data%20Deletion%20Request">email <span class="">hello@prasthana.in</span></a> and we'll confirm in writing.
         </p>
       </details>
-      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft rise">
+      <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between cursor-pointer select-none gap-4">
           <h3 class="font-headline text-[17px] text-primary font-bold">Is this investment advice?</h3>
-          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span>
+          <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
           No. Yomo is not a SEBI-registered investment adviser, does not sell or distribute investment products, and takes no commission from anyone. Roast, Pro and Zen are three ways of explaining your own numbers — analytics and education, not personalised advice.
@@ -663,13 +684,13 @@ tailwind.config = {
   </section>
 
   <!-- Final CTA -->
-  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-16">
+  <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-16 ix-rail" id="join">
     <div class="rounded-3xl bg-primary-container text-on-primary p-8 lg:p-16 relative overflow-hidden shadow-lift border border-white/10">
       <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#fde047]/15 blur-3xl pointer-events-none"></div>
       <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-[#65dd96]/15 blur-3xl pointer-events-none"></div>
       <div class="relative z-10 max-w-2xl">
         <div class="inline-flex items-center gap-2.5 px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-[#82fab0] mb-4">
-          <span class="w-2 h-2 rounded-full bg-[#82fab0] animate-pulse"></span>
+          <span class="w-2 h-2 rounded-full bg-[#82fab0]"></span>
           <span class="font-label text-label-sm uppercase font-bold tracking-wider">Private beta · invite only</span>
         </div>
         <h2 class="font-display text-[36px] leading-[44px] lg:text-[48px] lg:leading-[56px] font-extrabold text-on-primary tracking-tight">Ready for clear money math?</h2>
@@ -677,14 +698,14 @@ tailwind.config = {
           Get the whole picture — runway, investments and taxes in rupees — without handing over a bank password.
         </p>
         <div class="mt-8 max-w-md">
-          <form class="flex flex-col sm:flex-row items-stretch gap-3 w-full" data-waitlist data-subject="Yomo invite request — site CTA" data-plan="Free">
-        <input class="flex-1 h-14 px-4 bg-surface-container-lowest text-primary placeholder:text-secondary rounded-xl font-body text-body-md border border-hairline focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Enter your email" type="email" required aria-label="Your email"/>
-        <button class="h-14 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-all shadow-[0_4px_16px_rgba(16,18,34,0.18)] hover:-translate-y-0.5 flex items-center justify-center gap-2 btn-shimmer" type="submit">
+          <form class="flex flex-col sm:flex-row items-stretch gap-3 w-full" data-waitlist data-subject="Yomo invite request — site CTA" data-plan="Free" action="mailto:hello@prasthana.in" method="post" enctype="text/plain">
+        <label for="invite-email-1" class="ix-sr">Your email</label><input class="flex-1 h-14 px-4 bg-surface-container-lowest text-primary placeholder:text-secondary rounded-xl font-body text-body-md border border-hairline focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Enter your email" type="email" required aria-label="Your email" id="invite-email-1" name="email" autocomplete="email">
+        <button class="h-14 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-all shadow-[0_4px_16px_rgba(16,18,34,0.18)] hover:-translate-y-0.5 flex items-center justify-center gap-2" type="submit">
           Request invite
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
         </button>
       </form>
-      <p data-sent class="hidden mt-2 font-body text-body-sm text-[#047857]">Your mail app is opening with the request ready — send it and we'll reply from hello@prasthana.in.</p>
+      <p data-sent class="hidden mt-2 font-body text-body-sm text-[#047857]">Your mail app is opening with the request ready — send it and we'll reply from <a href="mailto:hello@prasthana.in" class="">hello@prasthana.in</a>.</p>
         </div>
         <p class="mt-4 font-body text-body-sm text-on-primary-container/80">Read-only by design · 21 bank alert formats · no credit card to start</p>
       </div>
@@ -692,12 +713,12 @@ tailwind.config = {
   </section>
 </main>
 <footer class="w-full bg-surface-container-lowest border-t border-hairline mt-space-xl">
-  <div class="max-w-7xl mx-auto px-6 lg:px-12 py-14">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12 py-14 ix-rail">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12">
       <div class="lg:col-span-2 flex flex-col gap-4">
         <div class="flex items-center gap-3">
           <span class="w-9 h-9 rounded-xl overflow-hidden bg-surface-container-low border border-hairline flex items-center justify-center shrink-0">
-            <img src="assets/mascot.png" alt="Yomo mascot" class="w-full h-full object-cover"/>
+            <img src="assets/mascot.png" alt="Yomo mascot" class="w-full h-full object-cover">
           </span>
           <span class="font-headline text-headline-sm text-primary font-bold tracking-tight">Yomo</span>
         </div>
@@ -711,10 +732,10 @@ tailwind.config = {
       </div>
       <div class="flex flex-col gap-4">
         <span class="font-label text-label-md text-primary font-bold">Product</span>
-        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Safe to spend</a>
-        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Portfolio &amp; net worth</a>
-        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Tax comparison</a>
-        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#how-it-works">How it reads your data</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#feature-pacing">Safe to spend</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#feature-holdings">Portfolio &amp; net worth</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#feature-tax">Tax comparison</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#how-it-works">How it reads your data</a>
       </div>
       <div class="flex flex-col gap-4">
         <span class="font-label text-label-md text-primary font-bold">Company</span>
@@ -739,7 +760,7 @@ tailwind.config = {
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mt-4 pt-4 border-t border-hairline">
         <p class="font-body text-body-sm text-on-surface-variant">© 2026 Yomo · a Prasthana product · made in India</p>
         <div class="flex items-center gap-4">
-          <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:hello@prasthana.in">hello@prasthana.in</a>
+          <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:hello@prasthana.in"><span class="">hello@prasthana.in</span></a>
           <span class="w-px h-3 bg-hairline hidden sm:block"></span>
           <span class="font-label text-label-sm text-on-surface-variant">Read-only sync</span>
         </div>
@@ -747,6 +768,5 @@ tailwind.config = {
     </div>
   </div>
 </footer>
-<script src="assets/site.js?v=9a22ce1e8d21" defer></script>
-</body>
+<script src="assets/preview-interactions.js?v=4aef8f4811b7" defer></script></body>
 </html>

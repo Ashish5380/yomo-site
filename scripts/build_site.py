@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CSS_VERSION = sha256((ROOT / "assets/site.css").read_bytes()).hexdigest()[:12]
+BRAND_VERSION = sha256((ROOT / "assets/preview-brand.css").read_bytes()).hexdigest()[:12]
 JS_VERSION = sha256((ROOT / "assets/site.js").read_bytes()).hexdigest()[:12]
 SITE = "https://meetyomo.in"
 MAIL = "hello@prasthana.in"
@@ -96,8 +97,8 @@ HEAD = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="theme-color" content="#f8f9fb"/>
-<script>try {{ if (localStorage.getItem('yomo-theme') === 'dark' || (!localStorage.getItem('yomo-theme') && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark'); }} catch (e) {{ if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark'); }}</script>
+<meta name="theme-color" content="#fafaf3"/>
+<script>try {{ if (localStorage.getItem('yomo-theme') === 'dark') document.documentElement.classList.add('dark'); }} catch (e) {{ /* storage unavailable */ }}</script>
 <title>{title}</title>
 <meta name="description" content="{desc}"/>
 <link rel="canonical" href="{site}{path}"/>
@@ -114,6 +115,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="assets/site.css?v={css_version}"/>
+<link rel="stylesheet" href="assets/preview-brand.css?v={brand_version}"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
 <script id="tailwind-config">{tw}</script>
 <noscript><style>.rise{{opacity:1;transform:none}}</style></noscript>
@@ -248,7 +250,7 @@ FOOTER = f"""<footer class="w-full bg-surface-container-lowest border-t border-h
 
 
 def page(path: str, title: str, desc: str, active: str, body: str) -> str:
-    head = HEAD.format(title=title, desc=desc, site=SITE, path="/" + path if path != "index.html" else "/", tw=TW_CONFIG, css_version=CSS_VERSION)
+    head = HEAD.format(title=title, desc=desc, site=SITE, path="/" + path if path != "index.html" else "/", tw=TW_CONFIG, css_version=CSS_VERSION, brand_version=BRAND_VERSION)
     return head + header(active) + "\n" + body.strip() + "\n" + FOOTER
 
 
