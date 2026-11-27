@@ -161,24 +161,24 @@ SECURITY = f"""
       <span class="font-label text-label-sm uppercase tracking-wider text-secondary font-bold">Security &amp; privacy</span>
       <h1 class="mt-3 font-display text-[40px] leading-[48px] lg:text-[52px] lg:leading-[58px] text-primary font-extrabold tracking-[-0.03em]">Read-only. Encrypted. Yours.</h1>
       <p class="mt-4 font-body text-body-lg text-secondary">
-        Yomo can read the money that you connect, with your explicit consent. It can never move it, hold it or trade it — there is no code path for that.
+        You choose which financial feeds and documents to connect. Yomo uses them for analysis and planning, not to move money or place orders.
       </p>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise">
         <div class="w-10 h-10 rounded-xl bg-[#ecfdf5] text-[#047857] border border-[#a7f3d0]/60 flex items-center justify-center">{icon('eye', 'w-5 h-5', '2')}</div>
-        <h2 class="font-headline text-headline-sm text-primary font-bold">Read-only by construction</h2>
-        <p class="font-body text-body-md text-secondary">No payment, transfer or order-placement code exists in the product. Not a permission we promise — a capability we never built.</p>
+        <h2 class="font-headline text-headline-sm text-primary font-bold">Read-only account access</h2>
+        <p class="font-body text-body-md text-secondary">Yomo cannot move money or place orders. Budgets and goals saved in Yomo are planning records, not instructions to your bank or broker.</p>
       </div>
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-1">
         <div class="w-10 h-10 rounded-xl bg-surface-container-low border border-hairline text-primary flex items-center justify-center">{icon('lock', 'w-5 h-5', '2')}</div>
         <h2 class="font-headline text-headline-sm text-primary font-bold">Encrypted at rest</h2>
-        <p class="font-body text-body-md text-secondary">Alert text and statement payloads are stored encrypted; the database never holds them in plaintext. Traffic runs over TLS.</p>
+        <p class="font-body text-body-md text-secondary">Encryption protects stored alert text and statement payloads. Parsed transaction records are used for analysis. Traffic runs over TLS.</p>
       </div>
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-2">
         <div class="w-10 h-10 rounded-xl bg-[#fef9c3] border border-[#fde047]/60 text-primary flex items-center justify-center">{icon('shield', 'w-5 h-5', '2')}</div>
         <h2 class="font-headline text-headline-sm text-primary font-bold">No products, no commissions</h2>
-        <p class="font-body text-body-md text-secondary">Yomo is not a SEBI-registered adviser and sells nothing. No one pays us to rank a fund, a card or a broker.</p>
+        <p class="font-body text-body-md text-secondary">Yomo is not a SEBI-registered adviser and does not sell investment products. No one pays us to rank a fund, a card or a broker.</p>
       </div>
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-3">
         <div class="w-10 h-10 rounded-xl bg-surface-container-low border border-hairline text-primary flex items-center justify-center">{icon('x', 'w-5 h-5', '2')}</div>
@@ -194,7 +194,7 @@ SECURITY = f"""
       <div class="mt-8 flex flex-col gap-4 font-body text-body-md text-secondary">
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary">{icon('mail', 'w-4 h-4', '2')}</span>
-          <p><span class="text-primary font-semibold">Gmail bank alerts.</span> Google's read-only OAuth scope, limited to messages from the bank senders you approve. Yomo stores the parsed transaction — amount, date, merchant — not your mailbox.</p>
+          <p><span class="text-primary font-semibold">Gmail bank alerts.</span> Google grants read-only Gmail access; this permission is not restricted to bank senders by Google. Yomo applies sender filtering for supported financial alerts. It stores parsed transactions and encrypted alert text used to check them.</p>
         </div>
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary">{icon('doc', 'w-4 h-4', '2')}</span>
@@ -202,19 +202,19 @@ SECURITY = f"""
         </div>
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary">{icon('chart', 'w-4 h-4', '2')}</span>
-          <p><span class="text-primary font-semibold">Broker reads.</span> Zerodha through a Kite Connect read session you authorise, plus Groww and INDmoney connections. Holdings and positions are read; orders are never touched.</p>
+          <p><span class="text-primary font-semibold">Broker reads.</span> Zerodha through a Kite Connect read session you authorise, plus Groww and INDmoney connections. Holdings and positions are imported for analysis; Yomo does not place orders.</p>
         </div>
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary">{icon('phone', 'w-4 h-4', '2')}</span>
-          <p><span class="text-primary font-semibold">Bank SMS, on Android only.</span> An allowlist of bank sender headers decides what leaves the phone. Personal messages and OTPs are never read or uploaded.</p>
+          <p><span class="text-primary font-semibold">Bank SMS, on Android only.</span> On-device filters select supported financial alerts by sender and exclude personal messages and OTP messages from upload. The web app also works without SMS access.</p>
         </div>
       </div>
     </div>
   </section>
 
   <section class="max-w-4xl mx-auto px-6 lg:px-12 py-20 w-full" id="data-deletion">
-    <h2 class="font-headline text-[30px] leading-[38px] text-primary font-extrabold tracking-tight">Delete everything, whenever.</h2>
-    <p class="mt-3 font-body text-body-lg text-secondary">Two taps in Settings: export the ledger as CSV, or delete the account and its data permanently. No retention queue for your transactions, no waiting on support.</p>
+    <h2 class="font-headline text-[30px] leading-[38px] text-primary font-extrabold tracking-tight">Export or delete your data.</h2>
+    <p class="mt-3 font-body text-body-lg text-secondary">Use Settings to export your ledger as CSV or delete your account data from the active database. Existing backups may retain a copy for up to 14 days before they expire.</p>
     <div class="mt-8 p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div class="flex items-center gap-3">
         <span class="w-10 h-10 rounded-xl bg-[#fee2e2] text-[#ef4444] border border-[#fca5a5] flex items-center justify-center shrink-0">{icon('x', 'w-5 h-5', '2')}</span>
@@ -225,7 +225,7 @@ SECURITY = f"""
       </div>
       <a class="h-12 px-6 rounded-xl bg-primary-container text-on-primary font-label text-label-lg flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors shrink-0" href="mailto:{MAIL}?subject=Data%20Deletion%20Request">Request deletion {icon('arrow', 'w-4 h-4', '2.2')}</a>
     </div>
-    <p class="mt-4 font-body text-body-sm text-secondary">Nightly backups are kept for 14 days for disaster recovery and then removed; a deletion request also removes the account from the active database immediately.</p>
+    <p class="mt-4 font-body text-body-sm text-secondary">Nightly backups expire within 14 days. In-app deletion removes account data from the active database immediately; it does not immediately erase existing backups. Email us if you need help or confirmation.</p>
   </section>
 
   <section class="max-w-4xl mx-auto px-6 lg:px-12 pb-20 w-full" id="faq">
@@ -233,11 +233,11 @@ SECURITY = f"""
     <div class="flex flex-col gap-4">
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">Is the sync really read-only?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary">{icon('chevron', 'w-4 h-4', '2.2')}</span></summary>
-        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Yes, structurally. Google's scope is read-only, the broker session is a read session, statements are files you hand over, and the Android reader only forwards bank messages. There is no capability anywhere in Yomo to withdraw, transfer or trade.</p>
+        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Yomo uses connected records to read transactions and holdings, not to submit payments or trades. Google grants read-only Gmail access and Yomo filters for supported financial senders. Statements are files you upload, and the Android reader filters alerts on-device.</p>
       </details>
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">Does the language model see my data?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary">{icon('chevron', 'w-4 h-4', '2.2')}</span></summary>
-        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Raw alert text and statement files never reach the model. It receives computed facts — totals, categories, merchant names, dates — and every rupee figure in a reply is produced in Python and checked before it is shown. Account numbers, OTPs and PANs are scrubbed from replies.</p>
+        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">The assistant uses your conversation and structured financial facts, such as totals, categories, merchant names and dates, to answer questions. Financial calculations run in code. Those facts can still be personal data: do not put bank passwords, PINs or payment authorisation codes in chat.</p>
       </details>
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">How do I stop a feed?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary">{icon('chevron', 'w-4 h-4', '2.2')}</span></summary>
@@ -271,7 +271,7 @@ ABOUT = f"""
           Most money apps give you a dashboard and let you do the thinking. Yomo flips it: ask in plain words — "how much went to food this month?", "can I afford Goa?", "old regime or new?" — and get an answer in rupees that is actually computed from your own records.
         </p>
         <p class="font-body text-body-lg text-secondary">
-          It reads the alerts and documents you already receive: Gmail bank alerts, forwarded emails, statements you upload, and on Android the bank SMS on your phone. It never asks for a bank login, never stores an OTP, and cannot move a rupee.
+          It reads the alerts and documents you already receive: Gmail bank alerts, forwarded emails, statements you upload, and on Android the bank SMS on your phone. You do not share a bank password to import these records, and Yomo cannot move money or place orders.
         </p>
         <p class="font-body text-body-lg text-primary font-semibold">The mission is simple: every Indian should be able to read their own money.</p>
         <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -302,12 +302,12 @@ ABOUT = f"""
       <div class="p-7 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise">
         {icon('chat', 'w-6 h-6 text-[#047857]', '1.8')}
         <h2 class="font-headline text-headline-sm text-primary font-bold">Chat first, always</h2>
-        <p class="font-body text-body-md text-secondary">If you can text, you can use Yomo. No tabs, no pivot tables, no onboarding video about "financial wellness".</p>
+        <p class="font-body text-body-md text-secondary">Ask in plain language. Open the records and calculations whenever you want to check an answer.</p>
       </div>
       <div class="p-7 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-1">
         {icon('eye', 'w-6 h-6 text-[#047857]', '1.8')}
         <h2 class="font-headline text-headline-sm text-primary font-bold">Read-only by design</h2>
-        <p class="font-body text-body-md text-secondary">Consent-driven feeds and a product with no transfer code. Yomo can see, never touch.</p>
+        <p class="font-body text-body-md text-secondary">Read-only access to your accounts. Budgets and goals are records inside Yomo; they do not authorise payments or trades.</p>
       </div>
       <div class="p-7 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-2">
         {icon('shield', 'w-6 h-6 text-[#047857]', '1.8')}
@@ -320,7 +320,7 @@ ABOUT = f"""
   <section class="max-w-4xl mx-auto px-6 lg:px-12 py-20 w-full">
     <h2 class="font-headline text-[30px] leading-[38px] text-primary font-extrabold tracking-tight">How it is built</h2>
     <div class="mt-8 flex flex-col gap-5 font-body text-body-lg text-secondary">
-      <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">The model never does the arithmetic.</span> Every balance, total, percentage and projection is computed in code in integer paise, turned into a rupee string, and handed to the assistant to quote. If a reply needs a number, the number was calculated first — a rule enforced in the system, not asked for in a prompt.</p>
+      <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Calculations you can check.</span> Financial calculations run in code, using your connected records and planning inputs. Correct arithmetic still needs complete inputs: check balances, missing bills and dates before relying on an affordability estimate.</p>
       <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Three voices, one set of facts.</span> Roast tells you the truth sharply, Pro gives you the analysis, Zen gives you calm guardrails. Roast unlocks after your first week, once there is enough real history to be fair about it.</p>
       <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Built in India for Indian money.</span> Salary dates, UPI narrations, 21 banks' alert formats, credit-card cycles, CAS statements, SIPs and two tax regimes are first-class objects — not localisations bolted on later.</p>
       <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Small, deliberate releases.</span> Yomo runs as a private beta. Features land when they are tested against real statements, and the free plan stays useful on purpose.</p>

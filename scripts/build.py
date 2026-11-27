@@ -24,16 +24,16 @@ PAGES = {
         body=PRICING,
     ),
     "security.html": dict(
-        title="Security & privacy — read-only by construction | Yomo",
+        title="Security & privacy — read-only account access | Yomo",
         desc=("How Yomo reads Indian bank alerts, statements and broker holdings without a bank password: read-only "
-              "feeds, encrypted storage, no OTPs kept, and in-app export and deletion."),
+              "feeds, Gmail permission details, encrypted storage, in-app deletion and backup retention."),
         active="security",
         body=SECURITY,
     ),
     "about.html": dict(
         title="About Yomo — a money app that counts like an accountant",
-        desc=("Yomo is a chat-first, read-only money assistant built in India by Prasthana. Every rupee figure is "
-              "computed in code; the model never does arithmetic. Meet Roast, Pro and Zen."),
+        desc=("Yomo is a chat-first money assistant built in India by Prasthana. Understand spending and affordability with "
+              "code-computed calculations and read-only account access. Check the records behind your answer."),
         active="about",
         body=ABOUT,
     ),

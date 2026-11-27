@@ -12,4 +12,6 @@ Static Yomo marketing site, deployed from this repository's `main` branch throug
 
 Preview with `python3 -m http.server 8109` and open `http://localhost:8109/`. The home page's invite forms open a prefilled email to `hello@prasthana.in`; there is no form backend. Plans are Free, Plus ₹399/month (₹3,990/year), and Pro ₹899/month (₹7,999/year); beta upgrades are activated manually.
 
-Before deploying, test the home page at desktop and phone widths, including the floating-card introduction/replay, sample ledger calculation, Roast Mode, walkthrough, billing switch, mobile menu, dark mode, and reduced-motion behavior. Then push `main`, wait for the GitHub Pages build for that commit, and check the public page and its fingerprinted assets.
+Before deploying, run `python3 -m unittest discover -s tests -v` after the build. The copy contracts cover hero priorities, qualified affordability, Gmail permission versus app filtering, deletion/backup wording, and spending-first feature order. Do not advertise the confirmation-first commitment workflow as available until the app release is deployed and verified.
+
+Test the home page at desktop and phone widths, including the floating-card introduction/replay, sample ledger calculation, Roast Mode, walkthrough, billing switch, mobile menu, dark mode, and reduced-motion behavior. Then push `main`, wait for the GitHub Pages build for that commit, and check the public page and its fingerprinted assets.

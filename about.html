@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#fafaf3"/>
 <script>try { if (localStorage.getItem('yomo-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) { /* storage unavailable */ }</script>
 <title>About Yomo — a money app that counts like an accountant</title>
-<meta name="description" content="Yomo is a chat-first, read-only money assistant built in India by Prasthana. Every rupee figure is computed in code; the model never does arithmetic. Meet Roast, Pro and Zen."/>
+<meta name="description" content="Yomo is a chat-first money assistant built in India by Prasthana. Understand spending and affordability with code-computed calculations and read-only account access. Check the records behind your answer."/>
 <link rel="canonical" href="https://meetyomo.in/about.html"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Yomo"/>
 <meta property="og:title" content="About Yomo — a money app that counts like an accountant"/>
-<meta property="og:description" content="Yomo is a chat-first, read-only money assistant built in India by Prasthana. Every rupee figure is computed in code; the model never does arithmetic. Meet Roast, Pro and Zen."/>
+<meta property="og:description" content="Yomo is a chat-first money assistant built in India by Prasthana. Understand spending and affordability with code-computed calculations and read-only account access. Check the records behind your answer."/>
 <meta property="og:url" content="https://meetyomo.in/about.html"/>
 <meta property="og:image" content="https://meetyomo.in/assets/icon-180.png"/>
 <meta name="twitter:card" content="summary"/>
@@ -151,7 +151,7 @@ tailwind.config = {
           Most money apps give you a dashboard and let you do the thinking. Yomo flips it: ask in plain words — "how much went to food this month?", "can I afford Goa?", "old regime or new?" — and get an answer in rupees that is actually computed from your own records.
         </p>
         <p class="font-body text-body-lg text-secondary">
-          It reads the alerts and documents you already receive: Gmail bank alerts, forwarded emails, statements you upload, and on Android the bank SMS on your phone. It never asks for a bank login, never stores an OTP, and cannot move a rupee.
+          It reads the alerts and documents you already receive: Gmail bank alerts, forwarded emails, statements you upload, and on Android the bank SMS on your phone. You do not share a bank password to import these records, and Yomo cannot move money or place orders.
         </p>
         <p class="font-body text-body-lg text-primary font-semibold">The mission is simple: every Indian should be able to read their own money.</p>
         <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -182,12 +182,12 @@ tailwind.config = {
       <div class="p-7 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise">
         <svg class="w-6 h-6 text-[#047857]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
         <h2 class="font-headline text-headline-sm text-primary font-bold">Chat first, always</h2>
-        <p class="font-body text-body-md text-secondary">If you can text, you can use Yomo. No tabs, no pivot tables, no onboarding video about "financial wellness".</p>
+        <p class="font-body text-body-md text-secondary">Ask in plain language. Open the records and calculations whenever you want to check an answer.</p>
       </div>
       <div class="p-7 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-1">
         <svg class="w-6 h-6 text-[#047857]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
         <h2 class="font-headline text-headline-sm text-primary font-bold">Read-only by design</h2>
-        <p class="font-body text-body-md text-secondary">Consent-driven feeds and a product with no transfer code. Yomo can see, never touch.</p>
+        <p class="font-body text-body-md text-secondary">Read-only access to your accounts. Budgets and goals are records inside Yomo; they do not authorise payments or trades.</p>
       </div>
       <div class="p-7 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-2">
         <svg class="w-6 h-6 text-[#047857]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
@@ -200,7 +200,7 @@ tailwind.config = {
   <section class="max-w-4xl mx-auto px-6 lg:px-12 py-20 w-full">
     <h2 class="font-headline text-[30px] leading-[38px] text-primary font-extrabold tracking-tight">How it is built</h2>
     <div class="mt-8 flex flex-col gap-5 font-body text-body-lg text-secondary">
-      <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">The model never does the arithmetic.</span> Every balance, total, percentage and projection is computed in code in integer paise, turned into a rupee string, and handed to the assistant to quote. If a reply needs a number, the number was calculated first — a rule enforced in the system, not asked for in a prompt.</p>
+      <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Calculations you can check.</span> Financial calculations run in code, using your connected records and planning inputs. Correct arithmetic still needs complete inputs: check balances, missing bills and dates before relying on an affordability estimate.</p>
       <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Three voices, one set of facts.</span> Roast tells you the truth sharply, Pro gives you the analysis, Zen gives you calm guardrails. Roast unlocks after your first week, once there is enough real history to be fair about it.</p>
       <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Built in India for Indian money.</span> Salary dates, UPI narrations, 21 banks' alert formats, credit-card cycles, CAS statements, SIPs and two tax regimes are first-class objects — not localisations bolted on later.</p>
       <p class="pt-5 border-t border-hairline"><span class="text-primary font-semibold">Small, deliberate releases.</span> Yomo runs as a private beta. Features land when they are tested against real statements, and the free plan stays useful on purpose.</p>
@@ -276,7 +276,7 @@ tailwind.config = {
     <div class="rounded-xl bg-surface-container-low border border-hairline p-6">
       <h2 class="font-label text-label-lg text-primary font-bold mb-2">What Yomo is, and is not</h2>
       <p class="font-body text-body-sm text-on-surface-variant leading-relaxed">
-        Yomo is a read-only money analytics tool built by Prasthana. It cannot move money, place orders, hold funds or act on your accounts, and it never asks for a bank password or an OTP. Yomo is not a SEBI-registered investment adviser and does not sell investment products; its insights are informational, not personalised advice. Mutual fund investments are subject to market risks — read the scheme documents before investing.
+        Yomo is a read-only money analytics tool built by Prasthana. It cannot move money, place orders, hold funds or act on your accounts, and it does not need your bank password, PIN or payment authorisation codes. Yomo is not a SEBI-registered investment adviser and does not sell investment products; its insights are informational, not personalised advice. Mutual fund investments are subject to market risks — read the scheme documents before investing.
       </p>
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mt-4 pt-4 border-t border-hairline">
         <p class="font-body text-body-sm text-on-surface-variant">© 2026 Yomo · a Prasthana product · made in India</p>

@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#fafaf3">
 <script>try { if (localStorage.getItem('yomo-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) { /* storage unavailable */ }</script>
 <title>Yomo — the read-only money assistant for India</title>
-<meta name="description" content="Yomo reads the bank alerts in your Gmail, the statements you forward and, on Android, the bank SMS on your phone — then answers what you can spend, what you owe and where it went. No bank logins. Free to start.">
+<meta name="description" content="Understand spending, bills and your estimated room to spend from the financial records you choose to connect. Read-only account access. Free to start.">
 <link rel="canonical" href="https://meetyomo.in/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yomo">
 <meta property="og:title" content="Yomo — the read-only money assistant for India">
-<meta property="og:description" content="Yomo reads the bank alerts in your Gmail, the statements you forward and, on Android, the bank SMS on your phone — then answers what you can spend, what you owe and where it went. No bank logins. Free to start.">
+<meta property="og:description" content="Understand spending, bills and your estimated room to spend from the financial records you choose to connect. Read-only account access. Free to start.">
 <meta property="og:url" content="https://meetyomo.in/">
 <meta property="og:image" content="https://meetyomo.in/assets/icon-180.png">
 <meta name="twitter:card" content="summary">
@@ -90,10 +90,10 @@
   <div class="ix-cover-copy">
   <p class="ix-kicker">Your read-only AI money assistant</p>
   <h1 class="ix-title" id="cover-title">Can I <em>afford it?</em></h1>
-  <p class="ix-cover-lead">Ask Yomo about payday, bills and weekend plans.</p>
+  <p class="ix-cover-lead">Understand what you spent, what’s coming up and what you can afford—from the financial records you choose to connect.</p>
   <div class="ix-cover-actions">
-    <a class="ix-cover-primary" href="#try-yomo">Try the sample ledger</a>
-    <a class="ix-cover-roast" href="#try-yomo" data-open-roast>Try Roast Mode</a>
+    <a class="ix-cover-primary" href="#request">Request invite</a>
+    <a class="ix-cover-roast" href="#try-yomo">Try the sample ledger</a>
   </div>
 </div>
 <div class="ix-orbit" aria-hidden="true">
@@ -116,9 +116,10 @@
           the numbers.
         </h2>
         <p class="mt-6 font-body text-[17px] leading-[26px] text-secondary max-w-2xl">
-          Yomo reads the bank alerts already sitting in your Gmail, the statements you forward, and — on Android — the bank SMS on your phone. Then it answers what you can spend, what you owe and where the money went. No bank logins. No OTPs. No spam.
+          Yomo reads the bank alerts already sitting in your Gmail, the statements you forward, and — on Android — the bank SMS on your phone. Then it answers what you can spend, what you owe and where the money went. No bank passwords or payment permissions.
         </p>
 
+          <p class="mt-6 font-body text-body-md text-secondary">Prefer a little humour? <a class="text-primary font-semibold underline" href="#try-yomo" data-open-roast>Try Roast Mode</a>.</p>
         </div>
 
       <div class="lg:col-span-5 relative ix-demo" id="try-yomo" tabindex="-1">
@@ -337,12 +338,12 @@
           <span class="font-label text-label-sm text-[#047857] uppercase font-bold tracking-wider">Step 02</span>
           <h3 class="font-headline text-headline-sm text-primary mt-1 mb-3 font-bold">Yomo reads the numbers</h3>
           <p class="font-body text-body-md text-secondary leading-relaxed">
-            It checks the sender, pulls out the amount, merchant and date in <span class="text-primary font-bold">₹</span>, and names Indian merchants like Swiggy, Blinkit or Third Wave. OTPs are dropped; alert text is stored encrypted and never handed to the language model.
+            It checks the sender, pulls out the amount, merchant and date in <span class="text-primary font-bold">₹</span>, and names Indian merchants like Swiggy, Blinkit or Third Wave. Financial-alert filters exclude OTP messages. Chat answers use structured transaction records rather than asking the model to do the arithmetic.
           </p>
         </div>
         <div class="mt-6 p-3.5 bg-surface-container-low rounded-xl border border-hairline flex items-center justify-between">
-          <span class="font-body text-body-sm text-secondary font-medium">OTPs retained</span>
-          <span class="font-label text-label-sm text-[#e53935] font-bold">none</span>
+          <span class="font-body text-body-sm text-secondary font-medium">SMS upload filter</span>
+          <span class="font-label text-label-sm text-[#e53935] font-bold">Bank alerts</span>
         </div>
       </div>
       <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between" data-walk-step="3">
@@ -351,7 +352,7 @@
           <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Step 03</span>
           <h3 class="font-headline text-headline-sm text-primary mt-1 mb-3 font-bold">You ask, Yomo answers</h3>
           <p class="font-body text-body-md text-secondary leading-relaxed">
-            "How much went to food this month?" "Can I afford Goa?" "Old regime or new?" Every figure is computed in the app from your own records and cited in rupees — never guessed by the model.
+            "How much went to food this month?" "Can I afford Goa?" "Old regime or new?" Financial calculations run in the app using your connected records. Ask to see the working, and check that your balances and bills are up to date.
           </p>
         </div>
         <div class="mt-6 p-3.5 bg-surface-container-low rounded-xl border border-hairline flex items-center justify-between">
@@ -383,7 +384,7 @@
             </div>
             <h3 class="font-headline text-headline-md text-primary font-bold">Safe to spend &amp; pacing</h3>
             <p class="font-body text-body-md text-secondary mt-3 leading-relaxed">
-              One number you can trust: what is genuinely left after fixed bills, subscriptions and what you have already set aside — paced to your salary date, not the calendar month.
+              See your estimated room to spend after the bills and money you have set aside, paced to payday. Estimates depend on your records: check for missing or outdated balances and bills before relying on them.
             </p>
           </div>
           <div class="mt-8 p-4 rounded-xl bg-surface-container-low border border-hairline">
@@ -405,6 +406,39 @@
   <input id="extra-spend" type="range" min="0" max="5000" step="250" value="0">
   <p>Remaining discretionary balance <output id="extra-result" for="extra-spend">₹14,250</output></p>
 </details>
+</div>
+        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between ix-feature" id="feature-merchant">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-10 h-10 rounded-xl bg-[#f3e8ff] flex items-center justify-center text-[#7e22ce] border border-[#d8b4fe]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path></svg></span>
+              <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Merchant intelligence</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-primary font-bold">Auto-categorisation you can correct</h3>
+            <p class="font-body text-body-md text-secondary mt-3 leading-relaxed">
+              UPI narrations turn into real merchant names — Third Wave Coffee, Decathlon, Blinkit, Apollo Pharmacy. Transactions are categorised automatically. You can review and change their categories.
+            </p>
+          </div>
+          <div class="mt-8 flex flex-col gap-2.5 bg-surface-container-low p-3.5 rounded-xl border border-hairline">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded text-[11px] bg-surface-container-lowest border border-hairline font-bold text-secondary">UPI</span>
+                <span class="font-body text-body-sm font-semibold text-primary">Third Wave Coffee</span>
+              </div>
+              <span class="font-body text-body-sm text-primary font-bold tnum">₹340.00</span>
+            </div>
+            <div class="flex items-center justify-between text-body-sm text-secondary pt-1 border-t border-hairline">
+              <div class="flex items-center gap-1.5">
+                <div class="w-4 h-4 rounded overflow-hidden shrink-0"><img alt="" class="w-full h-full object-cover" src="assets/mascot.png"></div>
+                <span class="text-[12px] text-[#047857] font-medium">Dining · auto-categorised</span>
+              </div>
+              <button class="text-[11px] text-primary font-bold underline ix-category-button" type="button" id="change-category" aria-controls="merchant-picker" aria-expanded="false">Change</button>
+            </div>
+          </div>
+        <div class="ix-disclose" id="merchant-picker" hidden>
+<label for="merchant-category">Sample transaction category</label>
+<select id="merchant-category"><option>Dining</option><option>Groceries</option><option>Other</option></select>
+<p id="category-result" aria-live="polite"></p>
+</div>
 </div>
         <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between ix-feature" id="feature-holdings">
           <div>
@@ -463,39 +497,6 @@
 <p class="tnum">₹1,84,320 − ₹1,42,408 = <strong>₹41,912</strong></p>
 <p>Difference between the two illustrated totals.</p></details>
 </div>
-        <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline shadow-soft flex flex-col justify-between ix-feature" id="feature-merchant">
-          <div>
-            <div class="flex items-center justify-between mb-6">
-              <span class="w-10 h-10 rounded-xl bg-[#f3e8ff] flex items-center justify-center text-[#7e22ce] border border-[#d8b4fe]/60"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path></svg></span>
-              <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Merchant intelligence</span>
-            </div>
-            <h3 class="font-headline text-headline-md text-primary font-bold">Auto-categorisation you can correct</h3>
-            <p class="font-body text-body-md text-secondary mt-3 leading-relaxed">
-              UPI narrations turn into real merchant names — Third Wave Coffee, Decathlon, Blinkit, Apollo Pharmacy. Every guess is yours to approve, change, or explain.
-            </p>
-          </div>
-          <div class="mt-8 flex flex-col gap-2.5 bg-surface-container-low p-3.5 rounded-xl border border-hairline">
-            <div class="flex items-center justify-between">
-              <div class="flex items-center gap-2">
-                <span class="px-2 py-0.5 rounded text-[11px] bg-surface-container-lowest border border-hairline font-bold text-secondary">UPI</span>
-                <span class="font-body text-body-sm font-semibold text-primary">Third Wave Coffee</span>
-              </div>
-              <span class="font-body text-body-sm text-primary font-bold tnum">₹340.00</span>
-            </div>
-            <div class="flex items-center justify-between text-body-sm text-secondary pt-1 border-t border-hairline">
-              <div class="flex items-center gap-1.5">
-                <div class="w-4 h-4 rounded overflow-hidden shrink-0"><img alt="" class="w-full h-full object-cover" src="assets/mascot.png"></div>
-                <span class="text-[12px] text-[#047857] font-medium">Dining · auto-confirmed</span>
-              </div>
-              <button class="text-[11px] text-primary font-bold underline ix-category-button" type="button" id="change-category" aria-controls="merchant-picker" aria-expanded="false">Change</button>
-            </div>
-          </div>
-        <div class="ix-disclose" id="merchant-picker" hidden>
-<label for="merchant-category">Sample transaction category</label>
-<select id="merchant-category"><option>Dining</option><option>Groceries</option><option>Other</option></select>
-<p id="category-result" aria-live="polite"></p>
-</div>
-</div>
       </div>
     </div>
   </section>
@@ -509,10 +510,10 @@
         <span class="font-label text-label-sm text-primary uppercase font-bold tracking-wider">Read-only, always</span>
       </div>
       <h2 class="font-headline text-[32px] leading-[40px] text-primary font-extrabold max-w-2xl tracking-tight">
-        Yomo never moves money, never places orders, and never asks for a bank password or an OTP.
+        Read-only access to your accounts. Yomo cannot move money or place orders.
       </h2>
       <p class="font-body text-body-lg text-secondary mt-3 max-w-3xl leading-relaxed">
-        Most finance apps ask for a bank login, an aggregator consent or full SMS access. Yomo reads only the financial alerts and documents you connect, and it tells you exactly what it stores.
+        Your Yomo budgets and goals are planning records, not instructions to your bank. You choose which supported financial feeds and documents to connect.
       </p>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12 pt-8 border-t border-hairline">
         <div class="bg-surface-container-low p-6 lg:p-7 rounded-2xl border border-hairline">
@@ -545,7 +546,7 @@
           <div class="w-10 h-10 rounded-xl bg-surface-container-lowest border border-hairline flex items-center justify-center text-primary shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg></div>
           <div>
             <h4 class="font-label text-label-lg text-primary font-bold">Your data is yours. Period.</h4>
-            <p class="font-body text-body-sm text-secondary">Export your ledger as CSV whenever you want, or delete everything from Settings — no email, no waiting.</p>
+            <p class="font-body text-body-sm text-secondary">Export your ledger as CSV or delete your data from Settings. Deletion removes it from the active database; backups expire within 14 days.</p>
           </div>
         </div>
         <div class="flex items-center gap-2 shrink-0">
@@ -632,7 +633,7 @@
           <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
-          Four read-only lanes: your Gmail bank alerts through Google's read-only OAuth, a private forwarding address on <span class="text-primary font-semibold">goyomo.in</span> that you point bank emails at, statement PDFs and CSVs you upload or share, and — on Android — an on-device reader that only sends messages from allowlisted bank senders. No bank login, no OTP, and no screen scraping at any point.
+          Four read-only lanes: your Gmail bank alerts through Google's read-only OAuth, a private forwarding address on <span class="text-primary font-semibold">goyomo.in</span> that you point bank emails at, statement PDFs and CSVs you upload or share, and — on Android — an on-device reader that only sends messages from allowlisted bank senders. No bank password or payment authorisation is needed to import these records.
         </p>
       </details>
       <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
@@ -659,7 +660,7 @@
           <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
-          Only if you want the Android app to catch UPI spends as they happen — and then only messages from allowlisted bank senders are read. Personal SMS and OTPs never leave the phone. The web app works without any SMS access at all.
+          Only if you want the Android app to catch UPI spends as they happen — on-device filters select supported financial alerts and exclude personal messages and OTP messages from upload. The web app works without any SMS access at all.
         </p>
       </details>
       <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
@@ -668,7 +669,7 @@
           <span class="w-7 h-7 shrink-0 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg></span>
         </summary>
         <p class="mt-4 font-body text-body-md text-secondary leading-relaxed pt-4 border-t border-hairline">
-          Both live in Settings. The CSV export is immediate; "Delete my data" permanently removes your transactions, holdings, chat history and connected feeds. Server backups roll off within 14 days. If you would rather ask a human, <a class="text-primary font-semibold underline" href="mailto:hello@prasthana.in?subject=Data%20Deletion%20Request">email <span class="">hello@prasthana.in</span></a> and we'll confirm in writing.
+          Both live in Settings. The CSV export is immediate; "Delete my data" removes your transactions, holdings, chat history and connected feeds from the active database. Existing backups may retain a copy until they expire within 14 days. If you would rather ask a human, <a class="text-primary font-semibold underline" href="mailto:hello@prasthana.in?subject=Data%20Deletion%20Request">email <span class="">hello@prasthana.in</span></a> and we'll confirm in writing.
         </p>
       </details>
       <details class="group bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
@@ -755,7 +756,7 @@
     <div class="rounded-xl bg-surface-container-low border border-hairline p-6">
       <h2 class="font-label text-label-lg text-primary font-bold mb-2">What Yomo is, and is not</h2>
       <p class="font-body text-body-sm text-on-surface-variant leading-relaxed">
-        Yomo is a read-only money analytics tool built by Prasthana. It cannot move money, place orders, hold funds or act on your accounts, and it never asks for a bank password or an OTP. Yomo is not a SEBI-registered investment adviser and does not sell investment products; its insights are informational, not personalised advice. Mutual fund investments are subject to market risks — read the scheme documents before investing.
+        Yomo is a read-only money analytics tool built by Prasthana. It cannot move money, place orders, hold funds or act on your accounts, and it does not need your bank password, PIN or payment authorisation codes. Yomo is not a SEBI-registered investment adviser and does not sell investment products; its insights are informational, not personalised advice. Mutual fund investments are subject to market risks — read the scheme documents before investing.
       </p>
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mt-4 pt-4 border-t border-hairline">
         <p class="font-body text-body-sm text-on-surface-variant">© 2026 Yomo · a Prasthana product · made in India</p>

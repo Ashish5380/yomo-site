@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="theme-color" content="#fafaf3"/>
 <script>try { if (localStorage.getItem('yomo-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) { /* storage unavailable */ }</script>
-<title>Security & privacy — read-only by construction | Yomo</title>
-<meta name="description" content="How Yomo reads Indian bank alerts, statements and broker holdings without a bank password: read-only feeds, encrypted storage, no OTPs kept, and in-app export and deletion."/>
+<title>Security & privacy — read-only account access | Yomo</title>
+<meta name="description" content="How Yomo reads Indian bank alerts, statements and broker holdings without a bank password: read-only feeds, Gmail permission details, encrypted storage, in-app deletion and backup retention."/>
 <link rel="canonical" href="https://meetyomo.in/security.html"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Yomo"/>
-<meta property="og:title" content="Security & privacy — read-only by construction | Yomo"/>
-<meta property="og:description" content="How Yomo reads Indian bank alerts, statements and broker holdings without a bank password: read-only feeds, encrypted storage, no OTPs kept, and in-app export and deletion."/>
+<meta property="og:title" content="Security & privacy — read-only account access | Yomo"/>
+<meta property="og:description" content="How Yomo reads Indian bank alerts, statements and broker holdings without a bank password: read-only feeds, Gmail permission details, encrypted storage, in-app deletion and backup retention."/>
 <meta property="og:url" content="https://meetyomo.in/security.html"/>
 <meta property="og:image" content="https://meetyomo.in/assets/icon-180.png"/>
 <meta name="twitter:card" content="summary"/>
@@ -145,24 +145,24 @@ tailwind.config = {
       <span class="font-label text-label-sm uppercase tracking-wider text-secondary font-bold">Security &amp; privacy</span>
       <h1 class="mt-3 font-display text-[40px] leading-[48px] lg:text-[52px] lg:leading-[58px] text-primary font-extrabold tracking-[-0.03em]">Read-only. Encrypted. Yours.</h1>
       <p class="mt-4 font-body text-body-lg text-secondary">
-        Yomo can read the money that you connect, with your explicit consent. It can never move it, hold it or trade it — there is no code path for that.
+        You choose which financial feeds and documents to connect. Yomo uses them for analysis and planning, not to move money or place orders.
       </p>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise">
         <div class="w-10 h-10 rounded-xl bg-[#ecfdf5] text-[#047857] border border-[#a7f3d0]/60 flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
-        <h2 class="font-headline text-headline-sm text-primary font-bold">Read-only by construction</h2>
-        <p class="font-body text-body-md text-secondary">No payment, transfer or order-placement code exists in the product. Not a permission we promise — a capability we never built.</p>
+        <h2 class="font-headline text-headline-sm text-primary font-bold">Read-only account access</h2>
+        <p class="font-body text-body-md text-secondary">Yomo cannot move money or place orders. Budgets and goals saved in Yomo are planning records, not instructions to your bank or broker.</p>
       </div>
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-1">
         <div class="w-10 h-10 rounded-xl bg-surface-container-low border border-hairline text-primary flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 118 0v3"/></svg></div>
         <h2 class="font-headline text-headline-sm text-primary font-bold">Encrypted at rest</h2>
-        <p class="font-body text-body-md text-secondary">Alert text and statement payloads are stored encrypted; the database never holds them in plaintext. Traffic runs over TLS.</p>
+        <p class="font-body text-body-md text-secondary">Encryption protects stored alert text and statement payloads. Parsed transaction records are used for analysis. Traffic runs over TLS.</p>
       </div>
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-2">
         <div class="w-10 h-10 rounded-xl bg-[#fef9c3] border border-[#fde047]/60 text-primary flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
         <h2 class="font-headline text-headline-sm text-primary font-bold">No products, no commissions</h2>
-        <p class="font-body text-body-md text-secondary">Yomo is not a SEBI-registered adviser and sells nothing. No one pays us to rank a fund, a card or a broker.</p>
+        <p class="font-body text-body-md text-secondary">Yomo is not a SEBI-registered adviser and does not sell investment products. No one pays us to rank a fund, a card or a broker.</p>
       </div>
       <div class="p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col gap-3 rise rise-3">
         <div class="w-10 h-10 rounded-xl bg-surface-container-low border border-hairline text-primary flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"/></svg></div>
@@ -178,7 +178,7 @@ tailwind.config = {
       <div class="mt-8 flex flex-col gap-4 font-body text-body-md text-secondary">
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></span>
-          <p><span class="text-primary font-semibold">Gmail bank alerts.</span> Google's read-only OAuth scope, limited to messages from the bank senders you approve. Yomo stores the parsed transaction — amount, date, merchant — not your mailbox.</p>
+          <p><span class="text-primary font-semibold">Gmail bank alerts.</span> Google grants read-only Gmail access; this permission is not restricted to bank senders by Google. Yomo applies sender filtering for supported financial alerts. It stores parsed transactions and encrypted alert text used to check them.</p>
         </div>
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></span>
@@ -186,19 +186,19 @@ tailwind.config = {
         </div>
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg></span>
-          <p><span class="text-primary font-semibold">Broker reads.</span> Zerodha through a Kite Connect read session you authorise, plus Groww and INDmoney connections. Holdings and positions are read; orders are never touched.</p>
+          <p><span class="text-primary font-semibold">Broker reads.</span> Zerodha through a Kite Connect read session you authorise, plus Groww and INDmoney connections. Holdings and positions are imported for analysis; Yomo does not place orders.</p>
         </div>
         <div class="p-5 rounded-xl bg-surface-container-lowest border border-hairline flex items-start gap-3">
           <span class="w-8 h-8 rounded-lg bg-surface-container-low border border-hairline flex items-center justify-center shrink-0 text-primary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg></span>
-          <p><span class="text-primary font-semibold">Bank SMS, on Android only.</span> An allowlist of bank sender headers decides what leaves the phone. Personal messages and OTPs are never read or uploaded.</p>
+          <p><span class="text-primary font-semibold">Bank SMS, on Android only.</span> On-device filters select supported financial alerts by sender and exclude personal messages and OTP messages from upload. The web app also works without SMS access.</p>
         </div>
       </div>
     </div>
   </section>
 
   <section class="max-w-4xl mx-auto px-6 lg:px-12 py-20 w-full" id="data-deletion">
-    <h2 class="font-headline text-[30px] leading-[38px] text-primary font-extrabold tracking-tight">Delete everything, whenever.</h2>
-    <p class="mt-3 font-body text-body-lg text-secondary">Two taps in Settings: export the ledger as CSV, or delete the account and its data permanently. No retention queue for your transactions, no waiting on support.</p>
+    <h2 class="font-headline text-[30px] leading-[38px] text-primary font-extrabold tracking-tight">Export or delete your data.</h2>
+    <p class="mt-3 font-body text-body-lg text-secondary">Use Settings to export your ledger as CSV or delete your account data from the active database. Existing backups may retain a copy for up to 14 days before they expire.</p>
     <div class="mt-8 p-6 rounded-2xl bg-surface-container-lowest border border-hairline shadow-soft flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div class="flex items-center gap-3">
         <span class="w-10 h-10 rounded-xl bg-[#fee2e2] text-[#ef4444] border border-[#fca5a5] flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"/></svg></span>
@@ -209,7 +209,7 @@ tailwind.config = {
       </div>
       <a class="h-12 px-6 rounded-xl bg-primary-container text-on-primary font-label text-label-lg flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors shrink-0" href="mailto:hello@prasthana.in?subject=Data%20Deletion%20Request">Request deletion <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
     </div>
-    <p class="mt-4 font-body text-body-sm text-secondary">Nightly backups are kept for 14 days for disaster recovery and then removed; a deletion request also removes the account from the active database immediately.</p>
+    <p class="mt-4 font-body text-body-sm text-secondary">Nightly backups expire within 14 days. In-app deletion removes account data from the active database immediately; it does not immediately erase existing backups. Email us if you need help or confirmation.</p>
   </section>
 
   <section class="max-w-4xl mx-auto px-6 lg:px-12 pb-20 w-full" id="faq">
@@ -217,11 +217,11 @@ tailwind.config = {
     <div class="flex flex-col gap-4">
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">Is the sync really read-only?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span></summary>
-        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Yes, structurally. Google's scope is read-only, the broker session is a read session, statements are files you hand over, and the Android reader only forwards bank messages. There is no capability anywhere in Yomo to withdraw, transfer or trade.</p>
+        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Yomo uses connected records to read transactions and holdings, not to submit payments or trades. Google grants read-only Gmail access and Yomo filters for supported financial senders. Statements are files you upload, and the Android reader filters alerts on-device.</p>
       </details>
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">Does the language model see my data?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span></summary>
-        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Raw alert text and statement files never reach the model. It receives computed facts — totals, categories, merchant names, dates — and every rupee figure in a reply is produced in Python and checked before it is shown. Account numbers, OTPs and PANs are scrubbed from replies.</p>
+        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">The assistant uses your conversation and structured financial facts, such as totals, categories, merchant names and dates, to answer questions. Financial calculations run in code. Those facts can still be personal data: do not put bank passwords, PINs or payment authorisation codes in chat.</p>
       </details>
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">How do I stop a feed?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></span></summary>
@@ -307,7 +307,7 @@ tailwind.config = {
     <div class="rounded-xl bg-surface-container-low border border-hairline p-6">
       <h2 class="font-label text-label-lg text-primary font-bold mb-2">What Yomo is, and is not</h2>
       <p class="font-body text-body-sm text-on-surface-variant leading-relaxed">
-        Yomo is a read-only money analytics tool built by Prasthana. It cannot move money, place orders, hold funds or act on your accounts, and it never asks for a bank password or an OTP. Yomo is not a SEBI-registered investment adviser and does not sell investment products; its insights are informational, not personalised advice. Mutual fund investments are subject to market risks — read the scheme documents before investing.
+        Yomo is a read-only money analytics tool built by Prasthana. It cannot move money, place orders, hold funds or act on your accounts, and it does not need your bank password, PIN or payment authorisation codes. Yomo is not a SEBI-registered investment adviser and does not sell investment products; its insights are informational, not personalised advice. Mutual fund investments are subject to market risks — read the scheme documents before investing.
       </p>
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mt-4 pt-4 border-t border-hairline">
         <p class="font-body text-body-sm text-on-surface-variant">© 2026 Yomo · a Prasthana product · made in India</p>
