@@ -97,7 +97,7 @@
 .web-marquee-track span { border: 1px solid var(--line); border-radius: 99px; padding: 10px 20px; white-space: nowrap; font-size: 13px; }
 .web-marquee-track .web-marquee-copy { border: 0; padding: 0; }
 .web-intro h2 { font-size: clamp(44px, 6vw, 86px); line-height: 1.03; max-width: 990px; margin-top: 20px; }
-.web-words span { display: inline-block; animation: web-word-in linear both; animation-timeline: view(); animation-range: entry 8% entry 84%; }
+.web-words span { display: inline-block; margin-inline-end: .22em; animation: web-word-in linear both; animation-timeline: view(); animation-range: entry 8% entry 84%; }
 .web-words span:nth-child(even) { color: #8b8b92; }
 .web-intro p { color: #5f5f66; margin-top: 26px; }
 .web-ask { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; padding-top: 30px; padding-bottom: 125px; }
