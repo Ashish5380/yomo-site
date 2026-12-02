@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="theme-color" content="#fafaf3"/>
-<script>try { if (localStorage.getItem('yomo-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) { /* storage unavailable */ }</script>
+<meta name="theme-color" content="#09090b"/>
 <title>About Yomo — a money app that counts like an accountant</title>
 <meta name="description" content="Yomo is a chat-first money assistant built in India by Prasthana. Understand spending and affordability with code-computed calculations and read-only account access. Check the records behind your answer."/>
 <link rel="canonical" href="https://meetyomo.in/about.html"/>
@@ -17,81 +16,13 @@
 <meta name="twitter:card" content="summary"/>
 <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64"/>
 <link rel="apple-touch-icon" href="assets/icon-180.png"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/preview-tailwind.css?v=8277ef63446a"/>
 <link rel="stylesheet" href="assets/site.css?v=a7bdd20609ad"/>
-<link rel="stylesheet" href="assets/preview-brand.css?v=dd6376a4dbd7"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
-<script id="tailwind-config">
-tailwind.config = {
-  darkMode: "class",
-  theme: {
-    extend: {
-      colors: Object.fromEntries([
-        "surface", "surface-dim", "surface-bright", "surface-container-lowest",
-        "surface-container-low", "surface-container", "surface-container-high",
-        "surface-container-highest", "on-surface", "on-surface-variant",
-        "inverse-surface", "inverse-on-surface", "hairline", "outline",
-        "outline-variant", "primary", "primary-hover", "on-primary",
-        "primary-container", "on-primary-container", "secondary", "on-secondary",
-        "secondary-container", "on-secondary-container", "tertiary",
-        "tertiary-container", "on-tertiary-container", "error",
-        "error-container", "on-error-container", "primary-fixed",
-        "primary-fixed-dim", "on-primary-fixed", "secondary-fixed",
-        "secondary-fixed-dim", "tertiary-fixed", "tertiary-fixed-dim",
-        "magenta", "prosperity"
-      ].map(name => [name, `rgb(var(--color-${name}) / <alpha-value>)`])),
-      borderRadius: {
-        sm: "0.25rem",
-        DEFAULT: "0.5rem",
-        md: "0.75rem",
-        lg: "1rem",
-        xl: "1.5rem",
-        full: "9999px"
-      },
-      spacing: {
-        gutter: "1rem",
-        "gutter-mobile": "0.75rem",
-        margin: "1.25rem",
-        "margin-mobile": "1rem",
-        "space-xs": "0.25rem",
-        "space-sm": "0.5rem",
-        "space-md": "1rem",
-        "space-lg": "1.5rem",
-        "space-xl": "2rem"
-      },
-      fontFamily: {
-        display: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
-        headline: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
-        body: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
-        label: ["Plus Jakarta Sans", "system-ui", "sans-serif"]
-      },
-      fontSize: {
-        "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.03em", fontWeight: "700" }],
-        "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "600" }],
-        "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.015em", fontWeight: "600" }],
-        "headline-sm": ["18px", { lineHeight: "26px", letterSpacing: "-0.01em", fontWeight: "600" }],
-        "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "-0.005em", fontWeight: "400" }],
-        "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }],
-        "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400" }],
-        "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "600" }],
-        "label-md": ["13px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "500" }],
-        "label-sm": ["11px", { lineHeight: "16px", letterSpacing: "0.04em", fontWeight: "600" }],
-        "currency-hero": ["34px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }],
-        "currency-card": ["20px", { lineHeight: "26px", letterSpacing: "-0.01em", fontWeight: "600" }]
-      },
-      boxShadow: {
-        soft: "0 4px 20px rgba(5,7,34,0.04)",
-        lift: "0 20px 36px -12px rgba(16,18,34,0.08), 0 1px 3px rgba(0,0,0,0.03)"
-      }
-    }
-  }
-};
-</script>
+<link rel="stylesheet" href="assets/website-landing.css?v=a698e8e976c0"/>
+<link rel="stylesheet" href="assets/public.css?v=2d8b54fce9be"/>
 <noscript><style>.rise{opacity:1;transform:none}</style></noscript>
 </head>
-<body class="bg-surface font-body text-body-md text-on-surface antialiased">
+<body class="subpage bg-surface font-body text-body-md text-on-surface antialiased">
 <header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl border-b border-hairline">
   <div class="h-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between gap-2 lg:gap-6">
     <a class="flex items-center gap-2 lg:gap-3 group shrink-0" href="index.html" aria-label="Yomo home">
@@ -105,21 +36,16 @@ tailwind.config = {
     </a>
     <nav class="hidden lg:flex items-center gap-8">
         <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#how-it-works">How it works</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#how">How it works</a>
         <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#features">Features</a>
         <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="pricing.html">Pricing</a>
         <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="security.html">Security</a>
         <a class="font-body-md text-body-md text-primary font-semibold relative after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-0.5 after:bg-primary after:rounded-full" href="about.html">About</a>
     </nav>
     <div class="flex items-center gap-1 min-[360px]:gap-2 lg:gap-3 shrink-0">
-      <button data-theme-toggle type="button" class="w-10 h-10 shrink-0 grid place-items-center rounded-full text-primary hover:bg-surface-container transition-colors" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-        <span class="w-8 h-8 rounded-full bg-surface-container grid place-items-center" aria-hidden="true">
-          <svg data-icon-moon class="w-[18px] h-[18px] fill-current" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Zm0-80q88 0 158-48.5T740-375q-20 5-40 8t-40 3q-123 0-209.5-86.5T364-660q0-20 3-40t8-40q-78 32-126.5 102T200-480q0 116 82 198t198 82Zm-10-270Z"/></svg>
-          <svg data-icon-sun class="w-[18px] h-[18px] fill-current" viewBox="0 -960 960 960"><path d="M480-360q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Zm0 80q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Zm326-268Z"/></svg>
-        </span>
-      </button>
-      <a class="inline-flex items-center justify-center gap-2 h-10 w-10 min-[360px]:w-auto min-[360px]:px-2 lg:px-4 rounded-lg bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors" href="#request" aria-label="Request invite">
-        <span class="hidden min-[360px]:inline">Request invite</span>
+
+      <a class="inline-flex items-center justify-center gap-2 h-10 w-10 min-[360px]:w-auto min-[360px]:px-2 lg:px-4 rounded-lg bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors" href="https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443/#route=login" aria-label="Get started in the Yomo app">
+        <span class="hidden min-[360px]:inline">Get started</span>
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 rounded-lg border border-hairline flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
@@ -130,7 +56,7 @@ tailwind.config = {
   <div id="mobile-menu" class="hidden lg:hidden bg-surface border-t border-hairline">
     <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-1">
         <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="index.html">Home</a>
-        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="index.html#how-it-works">How it works</a>
+        <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="index.html#how">How it works</a>
         <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="index.html#features">Features</a>
         <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="pricing.html">Pricing</a>
         <a class="px-3 py-3 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container transition-colors" href="security.html">Security</a>
@@ -155,7 +81,7 @@ tailwind.config = {
         </p>
         <p class="font-body text-body-lg text-primary font-semibold">The mission is simple: every Indian should be able to read their own money.</p>
         <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a class="h-12 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors" href="index.html#request">Request an invite <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+          <a class="h-12 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors" href="https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443/#route=login">Get started in app <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
           <a class="h-12 px-6 rounded-xl border border-hairline bg-surface-container-lowest text-primary font-label text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container transition-colors" href="mailto:hello@prasthana.in"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg> hello@prasthana.in</a>
         </div>
       </div>
@@ -217,7 +143,7 @@ tailwind.config = {
           <span class="font-label text-label-sm uppercase font-bold tracking-wider">Private beta · invite only</span>
         </div>
         <h2 class="font-display text-[34px] leading-[42px] lg:text-[44px] lg:leading-[52px] font-extrabold tracking-tight">See your own numbers clearly.</h2>
-        <p class="mt-3 font-body text-body-lg text-on-primary-container max-w-xl leading-relaxed">Request an invite — tell us your email and we'll reply from hello@prasthana.in with the next step.</p>
+        <p class="mt-3 font-body text-body-lg text-on-primary-container max-w-xl leading-relaxed">The free experience is available in the app. If you want to ask about planned paid plans, email hello@prasthana.in; sending the draft is your choice.</p>
         <div class="mt-7 max-w-md">
           <form class="flex flex-col sm:flex-row items-stretch gap-3 w-full" data-waitlist data-subject="Yomo invite request — subpage CTA" data-plan="Free">
         <input class="flex-1 h-14 px-4 bg-surface-container-lowest text-primary placeholder:text-secondary rounded-xl font-body text-body-md border border-hairline focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Enter your email" type="email" required aria-label="Your email"/>
@@ -256,13 +182,14 @@ tailwind.config = {
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Safe to spend</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Portfolio &amp; net worth</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Tax comparison</a>
-        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#how-it-works">How it reads your data</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#how">How it reads your data</a>
       </div>
       <div class="flex flex-col gap-4">
         <span class="font-label text-label-md text-primary font-bold">Company</span>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="about.html">About Yomo</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="pricing.html">Pricing</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="security.html">Security &amp; privacy</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443/privacy">App privacy policy</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:hello@prasthana.in">Contact</a>
       </div>
       <div class="flex flex-col gap-4">
@@ -289,6 +216,6 @@ tailwind.config = {
     </div>
   </div>
 </footer>
-<script src="assets/site.js?v=c2e3b0ebd498" defer></script>
+<script src="assets/site.js?v=e0d1240ed1c2" defer></script>
 </body>
 </html>

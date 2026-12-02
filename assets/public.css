@@ -1,0 +1,69 @@
+/* A static Pages shell around the app's editorial landing. No remote fonts or scripts. */
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f8f5ef; color: #09090b; font-family: WebGeist, sans-serif; }
+.web-skip { position: fixed; z-index: 100; top: -100px; left: 16px; color: #09090b; background: #f8f5ef; padding: 12px; }
+.web-skip:focus { top: 10px; }
+.web-noscript { margin: 0; padding: 16px 32px; font-size: 14px; background: #f8f5ef; }
+.web-fallback .web-scroll { overflow: visible; }
+.web-fallback-hero { padding: 110px 0; min-height: 70vh; display: flex; align-items: center; text-align: center; background: radial-gradient(ellipse at center, #242327, #09090b 70%); }
+.web-fallback-center { display: flex; align-items: center; flex-direction: column; gap: 26px; }
+.web-fallback-center h1 { font-size: clamp(52px, 9vw, 110px); line-height: 1; }
+.web-fallback-center em { color: #d9c9a3; font-style: normal; }
+.web-fallback-center p { font-size: clamp(17px, 2vw, 21px); max-width: 670px; color: #d3d1d0; }
+.web-fallback-center small { color: #c8c8ce; }
+.web-fallback-section { padding: 95px 0; }
+.web-fallback-section .web-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.web-fallback-section .web-heading h2 { font-size: clamp(36px, 5vw, 60px); }
+.web-fallback-section .web-wrap > p { max-width: 700px; }
+.web-fallback-grid { width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 18px; }
+.web-fallback-grid article { padding: 26px; border: 1px solid #e8e3d9; background: #fff; border-radius: 20px; }
+.web-fallback-grid article h3 { font-size: 25px; }
+.web-fallback-grid article p { margin: 16px 0; }
+.web-fallback-section.web-dark p { color: #d3d1d0; }
+.web-fallback .web-ask-answer { width: min(100%, 700px); min-height: 0; }
+.web-fallback .web-ask-answer p { margin-top: 16px; }
+.web-fallback a { text-decoration: none; }
+.web-fallback-menu { display: none; position: relative; }
+.web-fallback-menu summary { display: grid; place-items: center; list-style: none; cursor: pointer; width: 44px; height: 44px; border: 1px solid #5b5957; border-radius: 10px; font-size: 22px; }
+.web-fallback-menu summary::-webkit-details-marker { display: none; }
+.web-fallback-menu nav { position: absolute; top: 52px; right: 0; width: 210px; background: #171719; border: 1px solid #5b5957; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; }
+.web-fallback-menu nav a { color: #f8f5ef; padding: 10px; }
+.web-fallback a:focus-visible, .subpage a:focus-visible, .subpage button:focus-visible { outline: 3px solid #ad884c; outline-offset: 3px; }
+@media (max-width: 980px) { .web-fallback .web-nav { display: none; } .web-fallback-menu { display: block; } }
+@media (max-width: 370px) { .web-fallback .web-header-end .web-line { display: none; } }
+@media (max-width: 700px) { .web-fallback-hero { min-height: 80vh; } .web-fallback-section { padding: 65px 0; } }
+
+/* Same charcoal / cream / champagne vocabulary for the three document pages. */
+:root { --color-surface: 248 245 239; --color-surface-container-lowest: 255 255 255; --color-surface-container-low: 241 236 227; --color-surface-container: 232 227 217; --color-on-surface: 9 9 11; --color-on-surface-variant: 95 95 102; --color-primary: 9 9 11; --color-primary-hover: 42 39 35; --color-primary-container: 23 23 25; --color-secondary: 95 95 102; --color-on-primary: 248 245 239; --color-on-primary-container: 217 201 163; --color-hairline: 232 227 217; --color-tertiary-fixed: 217 201 163; }
+.subpage { background: #f8f5ef; color: #09090b; font-family: WebGeist, sans-serif; }
+.subpage .font-body, .subpage .font-headline, .subpage .font-display, .subpage .font-label { font-family: WebGeist, sans-serif; }
+.subpage .text-on-surface { color: #09090b; }
+.subpage header { background: #09090b; color: #f8f5ef; border-bottom: 1px solid #27272b; }
+.subpage header a, .subpage header button { color: #e7e3dd; }
+.subpage header a:hover { color: #d9c9a3; }
+.subpage header [data-theme-toggle] { display: none; }
+.subpage header #mobile-menu { background: #171719; border-color: #4c4845; }
+.subpage header #mobile-menu a { color: #f8f5ef; }
+.subpage header .bg-primary-container { background: #f8f5ef; color: #09090b; }
+.subpage header .text-primary { color: #f8f5ef; }
+.subpage header .text-secondary { color: #d9c9a3; }
+.subpage footer { background: #09090b; color: #f8f5ef; border-color: #3a3733; }
+.subpage footer .text-primary { color: #f8f5ef; }
+.subpage footer .text-on-surface-variant { color: #bdb9b2; }
+.subpage footer .border-hairline { border-color: #3a3733; }
+.subpage footer .bg-surface-container-low { background: #171719; }
+.subpage footer .bg-surface-container-lowest { background: #09090b; }
+.subpage .text-on-primary-container { color: #d9c9a3; }
+.subpage [data-waitlist] button { background: #d9c9a3; color: #09090b; }
+.subpage a:not([class]):hover { text-decoration: underline; }
+@media (min-width: 640px) { .subpage .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 768px) { .subpage .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .subpage .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) {
+ .subpage .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+ .subpage .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+ .subpage .lg\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+ .subpage .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+ .subpage .lg\:col-span-2 { grid-column: span 2 / span 2; }
+ .subpage .lg\:col-span-5 { grid-column: span 5 / span 5; }
+ .subpage .lg\:col-span-7 { grid-column: span 7 / span 7; }
+}

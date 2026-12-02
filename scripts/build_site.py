@@ -1,17 +1,8 @@
 #!/usr/bin/env python3
-"""Build the Yomo marketing site (meetyomo.in) from one shared shell.
+"""Shared document-page shell. Build all four pages with python3 scripts/build.py.
 
-Every page gets the same head, header, footer and design tokens, so navigation,
-branding and the legal disclosure cannot drift between pages. Run from anywhere:
-
-    python3 scripts/build_site.py
-
-Then serve the repo root (`python3 -m http.server 8109`) to preview, commit the
-generated HTML, and push to main — GitHub Pages serves the repo root.
-
-Design: "Serene Financial Flow" (Stitch export, 2026-11-21). Light architectural
-surfaces, deep navy structure, hairline borders, prosperity green for money that
-moved your way, magenta kept to micro-accents.
+Pricing, Security and About retain their policy bodies while using the landing's
+charcoal/cream/champagne palette and local font assets. No CDN or deployment step.
 """
 from __future__ import annotations
 
@@ -20,10 +11,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CSS_VERSION = sha256((ROOT / "assets/site.css").read_bytes()).hexdigest()[:12]
-BRAND_VERSION = sha256((ROOT / "assets/preview-brand.css").read_bytes()).hexdigest()[:12]
+TAILWIND_VERSION = sha256((ROOT / "assets/preview-tailwind.css").read_bytes()).hexdigest()[:12]
+WEBSITE_VERSION = sha256((ROOT / "assets/website-landing.css").read_bytes()).hexdigest()[:12]
+PUBLIC_VERSION = sha256((ROOT / "assets/public.css").read_bytes()).hexdigest()[:12]
 JS_VERSION = sha256((ROOT / "assets/site.js").read_bytes()).hexdigest()[:12]
 SITE = "https://meetyomo.in"
 MAIL = "hello@prasthana.in"
+APP = "https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443"
 
 TW_CONFIG = """
 tailwind.config = {
@@ -97,8 +91,7 @@ HEAD = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="theme-color" content="#fafaf3"/>
-<script>try {{ if (localStorage.getItem('yomo-theme') === 'dark') document.documentElement.classList.add('dark'); }} catch (e) {{ /* storage unavailable */ }}</script>
+<meta name="theme-color" content="#09090b"/>
 <title>{title}</title>
 <meta name="description" content="{desc}"/>
 <link rel="canonical" href="{site}{path}"/>
@@ -111,21 +104,18 @@ HEAD = """<!DOCTYPE html>
 <meta name="twitter:card" content="summary"/>
 <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64"/>
 <link rel="apple-touch-icon" href="assets/icon-180.png"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/preview-tailwind.css?v={tailwind_version}"/>
 <link rel="stylesheet" href="assets/site.css?v={css_version}"/>
-<link rel="stylesheet" href="assets/preview-brand.css?v={brand_version}"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
-<script id="tailwind-config">{tw}</script>
+<link rel="stylesheet" href="assets/website-landing.css?v={website_version}"/>
+<link rel="stylesheet" href="assets/public.css?v={public_version}"/>
 <noscript><style>.rise{{opacity:1;transform:none}}</style></noscript>
 </head>
-<body class="bg-surface font-body text-body-md text-on-surface antialiased">
+<body class="subpage bg-surface font-body text-body-md text-on-surface antialiased">
 """
 
 NAV = [
     ("Home", "index.html", "home"),
-    ("How it works", "index.html#how-it-works", "how"),
+    ("How it works", "index.html#how", "how"),
     ("Features", "index.html#features", "features"),
     ("Pricing", "pricing.html", "pricing"),
     ("Security", "security.html", "security"),
@@ -164,14 +154,9 @@ def header(active: str) -> str:
         {nav_links(active)}
     </nav>
     <div class="flex items-center gap-1 min-[360px]:gap-2 lg:gap-3 shrink-0">
-      <button data-theme-toggle type="button" class="w-10 h-10 shrink-0 grid place-items-center rounded-full text-primary hover:bg-surface-container transition-colors" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-        <span class="w-8 h-8 rounded-full bg-surface-container grid place-items-center" aria-hidden="true">
-          <svg data-icon-moon class="w-[18px] h-[18px] fill-current" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Zm0-80q88 0 158-48.5T740-375q-20 5-40 8t-40 3q-123 0-209.5-86.5T364-660q0-20 3-40t8-40q-78 32-126.5 102T200-480q0 116 82 198t198 82Zm-10-270Z"/></svg>
-          <svg data-icon-sun class="w-[18px] h-[18px] fill-current" viewBox="0 -960 960 960"><path d="M480-360q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Zm0 80q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Zm326-268Z"/></svg>
-        </span>
-      </button>
-      <a class="inline-flex items-center justify-center gap-2 h-10 w-10 min-[360px]:w-auto min-[360px]:px-2 lg:px-4 rounded-lg bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors" href="#request" aria-label="Request invite">
-        <span class="hidden min-[360px]:inline">Request invite</span>
+
+      <a class="inline-flex items-center justify-center gap-2 h-10 w-10 min-[360px]:w-auto min-[360px]:px-2 lg:px-4 rounded-lg bg-primary-container text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors" href="{APP}/#route=login" aria-label="Get started in the Yomo app">
+        <span class="hidden min-[360px]:inline">Get started</span>
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 rounded-lg border border-hairline flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
@@ -210,13 +195,14 @@ FOOTER = f"""<footer class="w-full bg-surface-container-lowest border-t border-h
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Safe to spend</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Portfolio &amp; net worth</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#features">Tax comparison</a>
-        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#how-it-works">How it reads your data</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html#how">How it reads your data</a>
       </div>
       <div class="flex flex-col gap-4">
         <span class="font-label text-label-md text-primary font-bold">Company</span>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="about.html">About Yomo</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="pricing.html">Pricing</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="security.html">Security &amp; privacy</a>
+        <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="{APP}/privacy">App privacy policy</a>
         <a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:{MAIL}">Contact</a>
       </div>
       <div class="flex flex-col gap-4">
@@ -250,7 +236,7 @@ FOOTER = f"""<footer class="w-full bg-surface-container-lowest border-t border-h
 
 
 def page(path: str, title: str, desc: str, active: str, body: str) -> str:
-    head = HEAD.format(title=title, desc=desc, site=SITE, path="/" + path if path != "index.html" else "/", tw=TW_CONFIG, css_version=CSS_VERSION, brand_version=BRAND_VERSION)
+    head = HEAD.format(title=title, desc=desc, site=SITE, path="/" + path if path != "index.html" else "/", css_version=CSS_VERSION, tailwind_version=TAILWIND_VERSION, website_version=WEBSITE_VERSION, public_version=PUBLIC_VERSION)
     return head + header(active) + "\n" + body.strip() + "\n" + FOOTER
 
 

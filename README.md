@@ -1,17 +1,25 @@
 # meetyomo.in
 
-Static Yomo marketing site, deployed from this repository's `main` branch through GitHub Pages (`CNAME`: `meetyomo.in`). This is separate from the Yomo app repository.
+Static GitHub Pages website, published only from this repository's `main` branch. The app lives separately. This branch changes the site source and generated pages only; building or testing does **not** publish, restart the app, or change DNS. `CNAME` remains `meetyomo.in`.
 
 ## Build
 
-`python3 scripts/build.py` generates the four committed HTML pages. Do not edit generated HTML directly.
+Run `python3 scripts/build.py` from any directory. Commit the generated `index.html`, `pricing.html`, `security.html`, `about.html`, `assets/website_design.js`, and `assets/website_static.js` with their sources. Never edit generated HTML or JS directly.
 
-- `scripts/index_template.html` is the approved interactive home-page design, adapted from the design preview. Its original motion and layout live in `assets/preview-design.css` and `assets/preview-interactions.js`. `assets/preview-tailwind.css` is the captured, local Tailwind utility stylesheet, so the home-page design does not depend on the Tailwind CDN. All imagery uses the existing local `assets/mascot.png`.
-- `scripts/build_site.py`, `scripts/pages_other.py`, `assets/site.css`, `assets/preview-brand.css`, and `assets/site.js` render the Pricing, Security, and About pages with the same cream/green palette. `scripts/pages_index.py` retains the old page body only because `pages_other.py` imports its shared invite-form helper.
-- The build fingerprints stylesheet/script URLs. Run it after every source or asset change and commit the resulting HTML.
+- `scripts/website_design.js` adapts the approved app landing composition (`money_agent/static/js/website_design.js`) for the public Pages site. `assets/website-landing.css` retains its local scroll, view, scan, card, and voice-wave animations, with reduced-motion handling. The build fingerprints the adapter, design module, its `dom.js` and `i18n.js` imports, and stylesheets.
+- `scripts/website_static.js` is the small adapter: all Get started and Log in actions enter the real app's `/#route=login`; invite-link entry is `/#route=pair`; privacy opens the app's `/privacy`. The app remains responsible for login, pairing, consent, personal calculations, and paid-tier availability. That app is currently on the owner's tailnet; outside visitors may not be able to open it. Do not substitute a fake checkout or auth endpoint.
+- `scripts/index_template.html` and `scripts/home_fallback.html` generate HTML with actual readable content, public prices, nav, and external links even with scripts off or an ES-module failure. The interactive examples and audio require JS. `assets/dom.js` and `assets/i18n.js` are small standalone helpers; they do not load authenticated app modules.
+- Twelve sample clips, local Geist/Geist Mono/Noto Sans Devanagari fonts, and their license notices live under `assets/audio/` and `assets/vendor/website-geist/`. The recordings are supplied examples only; they do not listen or record. Avoid CDN fonts, hotlinked imagery, or fabricated user data.
+- `scripts/pages_other.py` holds the document-page bodies; `scripts/build_site.py` holds their shared shell; `assets/public.css` gives those pages and the no-JS home the charcoal/cream/champagne palette. `assets/site.js` only handles mobile menu, scroll reveal, and the optional email draft form on document pages. The address stays `hello@prasthana.in`; a draft is not a submitted invite.
 
-Preview with `python3 -m http.server 8109` and open `http://localhost:8109/`. The home page's invite forms open a prefilled email to `hello@prasthana.in`; there is no form backend. Plans are Free, Plus ₹399/month (₹3,990/year), and Pro ₹899/month (₹7,999/year); beta upgrades are activated manually.
+Free is available. Plus (₹399/month or ₹3,990/year) and Pro (₹899/month or ₹7,999/year) are **planned** on the approved landing; no public checkout exists. Plan figures in illustrations are not personal balances, booked savings, tax returns, or permission to spend.
 
-Before deploying, run `python3 -m unittest discover -s tests -v` after the build. The copy contracts cover hero priorities, qualified affordability, Gmail permission versus app filtering, deletion/backup wording, and spending-first feature order. Do not advertise the confirmation-first commitment workflow as available until the app release is deployed and verified.
+## Checks
 
-Test the home page at desktop and phone widths, including the floating-card introduction/replay, sample ledger calculation, Roast Mode, walkthrough, billing switch, mobile menu, dark mode, and reduced-motion behavior. Then push `main`, wait for the GitHub Pages build for that commit, and check the public page and its fingerprinted assets.
+```
+python3 scripts/build.py
+python3 -m unittest discover -s tests -v
+python3 tests/browser_smoke.py
+```
+
+The browser script launches real Chrome and its own local `python3 -m http.server` against the repo root—no successful API responses are mocked. It exercises desktop, phone, reduced motion, no-JS fallback, language, three English/Hindi sample choices, audio, what-if, FAQ, CTA route callbacks, navigation, and document pages. Screenshots and `evidence.json` go under `~/.hermes/cache/scratch/yomo-site-new-design/` (override with `YOMO_SMOKE_DIR`). Verify generated file repeatability after the build. Do not push/deploy this branch as part of local implementation.

@@ -1,5 +1,5 @@
 """Pricing, security and about page bodies."""
-from build_site import icon, MAIL
+from build_site import icon, MAIL, APP
 from pages_index import request_form
 
 CHECK = icon('check', 'w-4 h-4 text-[#047857] shrink-0 mt-0.5', '2.5')
@@ -15,7 +15,7 @@ CTA_BLOCK = f"""
           <span class="font-label text-label-sm uppercase font-bold tracking-wider">Private beta · invite only</span>
         </div>
         <h2 class="font-display text-[34px] leading-[42px] lg:text-[44px] lg:leading-[52px] font-extrabold tracking-tight">See your own numbers clearly.</h2>
-        <p class="mt-3 font-body text-body-lg text-on-primary-container max-w-xl leading-relaxed">Request an invite — tell us your email and we'll reply from {MAIL} with the next step.</p>
+        <p class="mt-3 font-body text-body-lg text-on-primary-container max-w-xl leading-relaxed">The free experience is available in the app. If you want to ask about planned paid plans, email {MAIL}; sending the draft is your choice.</p>
         <div class="mt-7 max-w-md">
           {request_form('Yomo invite request — subpage CTA')}
         </div>
@@ -32,7 +32,7 @@ PRICING = f"""
       <span class="font-label text-label-sm uppercase tracking-wider text-secondary font-bold">Pricing</span>
       <h1 class="mt-3 font-display text-[40px] leading-[48px] lg:text-[52px] lg:leading-[58px] text-primary font-extrabold tracking-[-0.03em]">Three plans. No lock-in.</h1>
       <p class="mt-4 font-body text-body-lg text-secondary">
-        The free plan is genuinely usable. Plus adds the detail. Pro adds taxes and forward-looking maths. Exporting your data, deleting it and correcting a transaction stay free on every plan.
+        Free is available now. Plus and Pro are planned; the prices and proposed scopes below are previews, not a checkout or an entitlement. Exporting your data, deleting it and correcting a transaction stay free.
       </p>
     </div>
   </section>
@@ -52,18 +52,18 @@ PRICING = f"""
             <li class="flex items-start gap-2">{CHECK}<span>1 shared summary a week</span></li>
           </ul>
         </div>
-        <a class="mt-8 h-12 rounded-xl border border-hairline bg-surface-container-lowest text-primary font-label text-label-lg flex items-center justify-center hover:bg-surface-container transition-colors" href="#request">Start free</a>
+        <a class="mt-8 h-12 rounded-xl border border-hairline bg-surface-container-lowest text-primary font-label text-label-lg flex items-center justify-center hover:bg-surface-container transition-colors" href="{APP}/#route=login">Get started in app</a>
       </div>
 
       <div class="bg-primary-container text-on-primary rounded-2xl p-8 border border-white/10 shadow-lift relative overflow-hidden flex flex-col justify-between rise rise-1">
         <div class="absolute -top-28 -right-24 w-72 h-72 rounded-full bg-[#fde047]/15 blur-3xl pointer-events-none"></div>
         <div class="relative">
           <div class="flex items-center justify-between">
-            <span class="font-label text-label-sm text-tertiary-fixed uppercase font-bold tracking-wider">Plus</span>
-            <span class="font-label text-[10px] px-2 py-0.5 rounded-full bg-white/10 border border-white/15 text-[#82fab0] uppercase tracking-wider font-bold">Most people</span>
+            <span class="font-label text-label-sm text-tertiary-fixed uppercase font-bold tracking-wider">Plus · planned</span>
+            <span class="font-label text-[10px] px-2 py-0.5 rounded-full bg-white/10 border border-white/15 text-[#d9c9a3] uppercase tracking-wider font-bold">Coming soon</span>
           </div>
           <div class="mt-3 flex items-baseline gap-1"><span class="font-display text-[40px] leading-[46px] font-extrabold tnum">₹399</span><span class="font-body text-body-md text-on-primary-container">/ month</span></div>
-          <p class="font-body text-body-sm text-on-primary-container mt-1">₹3,990 a year — two months free</p>
+          <p class="font-body text-body-sm text-on-primary-container mt-1">₹3,990 / year · planned</p>
           <ul class="mt-6 flex flex-col gap-3 font-body text-body-md">
             <li class="flex items-start gap-2">{icon('check', 'w-4 h-4 text-[#82fab0] shrink-0 mt-0.5', '2.5')}<span>Everything in Free, without the daily cap</span></li>
             <li class="flex items-start gap-2">{icon('check', 'w-4 h-4 text-[#82fab0] shrink-0 mt-0.5', '2.5')}<span>Full history and unlimited goals</span></li>
@@ -72,14 +72,14 @@ PRICING = f"""
             <li class="flex items-start gap-2">{icon('check', 'w-4 h-4 text-[#82fab0] shrink-0 mt-0.5', '2.5')}<span>Every alert, the spend map, the full weekly story</span></li>
           </ul>
         </div>
-        <a class="mt-8 h-12 rounded-xl bg-[#82fab0] text-[#00210f] font-label text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-[#65dd96] transition-colors relative" href="#request">Choose Plus {icon('arrow', 'w-4 h-4', '2.5')}</a>
+        <span class="mt-8 h-12 rounded-xl border border-white/20 font-label text-label-lg flex items-center justify-center relative">No checkout available</span>
       </div>
 
       <div class="bg-surface-container-lowest rounded-2xl p-8 border border-hairline flex flex-col justify-between rise rise-2">
         <div>
-          <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Pro</span>
+          <span class="font-label text-label-sm text-secondary uppercase font-bold tracking-wider">Pro · planned</span>
           <div class="mt-3 flex items-baseline gap-1"><span class="font-display text-[40px] leading-[46px] font-extrabold text-primary tnum">₹899</span><span class="font-body text-body-md text-secondary">/ month</span></div>
-          <p class="font-body text-body-sm text-secondary mt-1">₹7,999 a year — two months free</p>
+          <p class="font-body text-body-sm text-secondary mt-1">₹7,999 / year · planned</p>
           <ul class="mt-6 flex flex-col gap-3 font-body text-body-md text-primary">
             <li class="flex items-start gap-2">{CHECK}<span>Everything in Plus</span></li>
             <li class="flex items-start gap-2">{CHECK}<span>Old vs new tax pack, with the working</span></li>
@@ -87,11 +87,11 @@ PRICING = f"""
             <li class="flex items-start gap-2">{CHECK}<span>Unlimited connected accounts</span></li>
           </ul>
         </div>
-        <a class="mt-8 h-12 rounded-xl border border-hairline bg-surface-container-lowest text-primary font-label text-label-lg flex items-center justify-center hover:bg-surface-container transition-colors" href="#request">Choose Pro</a>
+        <span class="mt-8 h-12 rounded-xl border border-hairline text-primary font-label text-label-lg flex items-center justify-center">No checkout available</span>
       </div>
     </div>
     <p class="font-body text-body-sm text-secondary text-center mt-6">
-      Prices in ₹, inclusive of taxes. Plans are activated by hand during the beta — request one and we'll set it up. Cancel anytime; your export and delete rights never depend on a plan.
+      Prices in ₹. Plus and Pro prices and scopes are planned and may change; there is no checkout or automatic activation on this site. Your export and delete rights never depend on a plan.
     </p>
   </section>
 
@@ -133,15 +133,15 @@ PRICING = f"""
     <div class="flex flex-col gap-4">
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">How is payment taken during the beta?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary">{icon('chevron', 'w-4 h-4', '2.2')}</span></summary>
-        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">By hand, on purpose. You request a plan from the app or by email, we confirm the price in writing and activate it. No card is stored by Yomo, and there is no auto-renewal you cannot see.</p>
+        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">There is no checkout on this website. Plus and Pro prices are previews, not a charge. For current availability and payment terms, contact <a href="mailto:{MAIL}">{MAIL}</a>.</p>
       </details>
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">What happens if I stop paying?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary">{icon('chevron', 'w-4 h-4', '2.2')}</span></summary>
-        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">The account drops to Free at the end of the period. Nothing is deleted, and exporting or deleting your data stays available.</p>
+        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Free remains available; exporting and deleting your data do not require a paid plan. Paid availability and any future cancellation terms will be confirmed before a charge.</p>
       </details>
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">Can I switch plans or get a refund?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary">{icon('chevron', 'w-4 h-4', '2.2')}</span></summary>
-        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">Yes. Ask in the app or at <a class="text-primary font-semibold underline" href="mailto:{MAIL}">{MAIL}</a> and we will move you, pro-rate or refund the current period — a beta should not trap anyone.</p>
+        <p class="mt-4 pt-4 border-t border-hairline font-body text-body-md text-secondary leading-relaxed">There is no self-serve paid switch or checkout on this site. Write to <a class="text-primary font-semibold underline" href="mailto:{MAIL}">{MAIL}</a> about an existing beta arrangement; we will confirm its terms with you directly.</p>
       </details>
       <details class="bg-surface-container-lowest rounded-2xl p-6 border border-hairline shadow-soft">
         <summary class="flex items-center justify-between gap-4"><h3 class="font-headline text-[17px] text-primary font-bold">Do I need a credit card to start?</h3><span class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center chev text-secondary">{icon('chevron', 'w-4 h-4', '2.2')}</span></summary>
@@ -275,7 +275,7 @@ ABOUT = f"""
         </p>
         <p class="font-body text-body-lg text-primary font-semibold">The mission is simple: every Indian should be able to read their own money.</p>
         <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a class="h-12 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors" href="index.html#request">Request an invite {icon('arrow', 'w-4 h-4', '2.2')}</a>
+          <a class="h-12 px-7 rounded-xl bg-primary-container text-on-primary font-label text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors" href="{APP}/#route=login">Get started in app {icon('arrow', 'w-4 h-4', '2.2')}</a>
           <a class="h-12 px-6 rounded-xl border border-hairline bg-surface-container-lowest text-primary font-label text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container transition-colors" href="mailto:{MAIL}">{icon('mail', 'w-4 h-4', '2')} {MAIL}</a>
         </div>
       </div>

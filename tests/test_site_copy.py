@@ -16,15 +16,14 @@ def text(html):
 
 
 class SiteCopyTests(unittest.TestCase):
-    def test_hero_prioritises_invite_and_financial_value(self):
+    def test_hero_prioritises_app_entry_and_illustrative_value(self):
         html = page('index.html')
-        hero = html.split('<div class="ix-cover-copy">', 1)[1].split('<div class="ix-orbit"', 1)[0]
+        hero = html.split('id="scene"', 1)[1].split('</section>', 1)[0]
         self.assertIn('what you can afford', text(hero))
-        self.assertRegex(hero, r'class="ix-cover-primary" href="#request">Request invite</a>')
+        self.assertIn('href="https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443/#route=login">Get started</a>', hero)
         self.assertIn('Try the sample ledger', hero)
-        self.assertNotIn('data-open-roast', hero)
-        self.assertEqual(html.count('data-open-roast'), 1)
-        self.assertIn('records you choose to connect', html.split('</head>')[0])
+        self.assertIn('records you choose to connect', hero)
+        self.assertNotIn('Available to spend', hero)
 
     def test_public_claims_describe_limits_and_actual_controls(self):
         home = text(page('index.html'))
@@ -46,8 +45,10 @@ class SiteCopyTests(unittest.TestCase):
             self.assertNotIn('Stay ahead of your bills', content, 'Do not market the unreleased commitment workflow as live')
 
     def test_spending_features_precede_portfolio_and_tax(self):
-        ids = re.findall(r'id="(feature-[a-z]+)"', page('index.html'))
-        self.assertEqual(ids, ['feature-pacing', 'feature-merchant', 'feature-holdings', 'feature-tax'])
+        features = text(page('index.html').split('id="features"', 1)[1].split('</section>', 1)[0])
+        self.assertLess(features.index('Know what is left after bills.'), features.index('Review a category'))
+        self.assertLess(features.index('Review a category'), features.index('Portfolio context.'))
+        self.assertLess(features.index('Portfolio context.'), features.index('Tax comparison.'))
 
 
 if __name__ == '__main__':

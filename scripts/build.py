@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Render the Yomo marketing site. Usage: python3 scripts/build.py
-
-The home page is the approved interactive design export, with its exact
-animation CSS and JavaScript kept in local assets. The other three pages use
-the shared shell in build_site.py and their bodies in pages_other.py.
-"""
+"""Build the Pages site from the adapted app design and the three document pages."""
 import sys
 from hashlib import sha256
 from pathlib import Path
@@ -18,8 +13,8 @@ from pages_other import ABOUT, PRICING, SECURITY  # noqa: E402
 PAGES = {
     "pricing.html": dict(
         title="Pricing — Free, Plus ₹399/mo, Pro ₹899/mo | Yomo",
-        desc=("Yomo pricing: start free, then Plus at ₹399/month (₹3,990/year) for the full picture, or Pro at "
-              "₹899/month (₹7,999/year) for tax and what-if planning. Exporting and deleting your data stay free."),
+        desc=("Yomo pricing: Free is available; Plus ₹399/month (₹3,990/year) and Pro ₹899/month "
+              "(₹7,999/year) are planned, with no checkout. Exporting and deleting data stay free."),
         active="pricing",
         body=PRICING,
     ),
@@ -40,14 +35,28 @@ PAGES = {
 }
 
 root = HERE.parent
+assets = root / "assets"
+def fingerprint(path):
+    return sha256(path.read_bytes()).hexdigest()[:12]
+
+# Keep browser imports versioned all the way down (adapter → design → helpers).
+design = (HERE / "website_design.js").read_text(encoding="utf-8")
+for name in ("dom", "i18n"):
+    design = design.replace(f'"./{name}.js"', f'"./{name}.js?v={fingerprint(assets / (name + ".js"))}"')
+(assets / "website_design.js").write_text(design, encoding="utf-8")
+adapter = (HERE / "website_static.js").read_text(encoding="utf-8")
+adapter = adapter.replace("__DESIGN_JS_HASH__", fingerprint(assets / "website_design.js"))
+adapter = adapter.replace("__I18N_HASH__", fingerprint(assets / "i18n.js"))
+(assets / "website_static.js").write_text(adapter, encoding="utf-8")
+
 template = (HERE / "index_template.html").read_text(encoding="utf-8")
+template = template.replace("__HOME_FALLBACK__", (HERE / "home_fallback.html").read_text(encoding="utf-8"))
 for marker, filename in {
-    "__TAILWIND_HASH__": "preview-tailwind.css",
-    "__SITE_CSS_HASH__": "site.css",
-    "__DESIGN_HASH__": "preview-design.css",
-    "__SCRIPT_HASH__": "preview-interactions.js",
+    "__DESIGN_CSS_HASH__": "website-landing.css",
+    "__PUBLIC_CSS_HASH__": "public.css",
+    "__ADAPTER_HASH__": "website_static.js",
 }.items():
-    template = template.replace(marker, sha256((root / "assets" / filename).read_bytes()).hexdigest()[:12])
+    template = template.replace(marker, fingerprint(assets / filename))
 (root / "index.html").write_text(template, encoding="utf-8")
 print(f"wrote {'index.html':16} {len(template.encode('utf-8')):>7,} bytes")
 for filename, spec in PAGES.items():
