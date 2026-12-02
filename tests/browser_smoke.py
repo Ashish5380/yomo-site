@@ -98,10 +98,10 @@ try:
             def abort_external(route):
                 requested.append(route.request.url)
                 route.abort()
-            page.route("https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443/**", abort_external)
+            page.route("https://ashish-optiplex-3050.tailc5a2c0.ts.net/**", abort_external)
             page.locator(".web-header-end button", has_text="Get started").click()
             page.wait_for_timeout(250)
-            check("start_cta_external_login", requested == ["https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443/"] and 'navigate("#route=login")' in (ROOT / 'assets/website_static.js').read_text())
+            check("start_cta_external_login", requested == ["https://ashish-optiplex-3050.tailc5a2c0.ts.net/"] and 'navigate("#route=login")' in (ROOT / 'assets/website_static.js').read_text())
             check("no_desktop_page_errors", not errors and not bad)
             desktop.close()
 

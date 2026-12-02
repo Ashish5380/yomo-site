@@ -17,7 +17,7 @@ PUBLIC_VERSION = sha256((ROOT / "assets/public.css").read_bytes()).hexdigest()[:
 JS_VERSION = sha256((ROOT / "assets/site.js").read_bytes()).hexdigest()[:12]
 SITE = "https://meetyomo.in"
 MAIL = "hello@prasthana.in"
-APP = "https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443"
+APP = "https://ashish-optiplex-3050.tailc5a2c0.ts.net"
 
 TW_CONFIG = """
 tailwind.config = {

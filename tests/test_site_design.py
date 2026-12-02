@@ -4,10 +4,20 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-APP = "https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443"
+APP = "https://ashish-optiplex-3050.tailc5a2c0.ts.net"
 
 
 class PublicWebsiteTests(unittest.TestCase):
+    def test_all_public_app_links_use_funnel_https_port(self):
+        for name in ('index.html', 'pricing.html', 'security.html', 'about.html',
+                     'assets/website_static.js', 'scripts/website_static.js',
+                     'scripts/home_fallback.html', 'scripts/build_site.py'):
+            with self.subTest(file=name):
+                content = (ROOT / name).read_text()
+                self.assertNotIn('.ts.net:8443', content)
+                self.assertNotIn('.ts.net:8444', content)
+                self.assertIn(APP, content)
+
     def test_home_has_readable_no_script_content_and_source_design(self):
         html = (ROOT / "index.html").read_text()
         self.assertIn('<noscript>', html)

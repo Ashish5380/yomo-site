@@ -20,7 +20,7 @@ class SiteCopyTests(unittest.TestCase):
         html = page('index.html')
         hero = html.split('id="scene"', 1)[1].split('</section>', 1)[0]
         self.assertIn('what you can afford', text(hero))
-        self.assertIn('href="https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443/#route=login">Get started</a>', hero)
+        self.assertIn('href="https://ashish-optiplex-3050.tailc5a2c0.ts.net/#route=login">Get started</a>', hero)
         self.assertIn('Try the sample ledger', hero)
         self.assertIn('records you choose to connect', hero)
         self.assertNotIn('Available to spend', hero)

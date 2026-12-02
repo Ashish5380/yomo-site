@@ -2,7 +2,7 @@
 import { createWebsite } from "./website_design.js?v=a0b14fdc4345";
 import { getLang, setLang } from "./i18n.js?v=5d366a41245b";
 
-const APP = "https://ashish-optiplex-3050.tailc5a2c0.ts.net:8443";
+const APP = "https://ashish-optiplex-3050.tailc5a2c0.ts.net";
 let site;
 const navigate = hash => { location.href = `${APP}/${hash}`; };
 const mount = () => {
